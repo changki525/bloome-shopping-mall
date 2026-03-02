@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@300;400;500;600;700;800;900&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 900px; height: 1400px; font-family: 'Noto Sans KR', 'Inter', sans-serif; overflow: hidden; position: relative; background: #0F1B2D; }
+  .top-line { position: absolute; left: 60px; top: 60px; width: 60px; height: 4px; background: #3B82F6; border-radius: 2px; }
+  .label { position: absolute; left: 60px; top: 85px; font-family: 'Inter'; font-size: 12px; font-weight: 600; color: #60A5FA; letter-spacing: 3px; }
+  .title { position: absolute; left: 60px; top: 120px; font-size: 36px; font-weight: 800; color: #FFFFFF; letter-spacing: -1px; }
+  .divider { position: absolute; left: 60px; top: 190px; width: 780px; height: 1px; background: rgba(255,255,255,0.08); }
+  .pkg { position: absolute; top: 220px; width: 246px; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px; }
+  .pkg1 { left: 60px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); }
+  .pkg2 { left: 327px; background: rgba(59,130,246,0.08); border: 1.5px solid rgba(59,130,246,0.3); }
+  .pkg3 { left: 594px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); }
+  .pkg-title { font-family: 'Inter'; font-size: 13px; font-weight: 700; letter-spacing: 2px; }
+  .pkg1 .pkg-title, .pkg3 .pkg-title { color: #60A5FA; }
+  .pkg2 .pkg-title { color: #3B82F6; }
+  .pkg-divider { width: 190px; height: 1px; }
+  .pkg1 .pkg-divider, .pkg3 .pkg-divider { background: rgba(255,255,255,0.06); }
+  .pkg2 .pkg-divider { background: rgba(59,130,246,0.15); }
+  .pkg-item { font-size: 13px; }
+  .pkg1 .pkg-item, .pkg3 .pkg-item { color: rgba(255,255,255,0.6); }
+  .pkg2 .pkg-item { color: rgba(255,255,255,0.7); }
+  .note { position: absolute; left: 60px; top: 1260px; font-size: 13px; color: rgba(255,255,255,0.3); line-height: 1.8; }
+  .bottom-img { position: absolute; left: 60px; top: 870px; width: 780px; height: 340px; border-radius: 12px; overflow: hidden; }
+  .bottom-img img { width: 100%; height: 100%; object-fit: cover; }
+</style>
+</head>
+<body>
+  <div class="top-line"></div>
+  <div class="label">PACKAGE</div>
+  <div class="title">패키지 안내</div>
+  <div class="divider"></div>
+  <div class="pkg pkg1">
+    <div class="pkg-title">STANDARD</div>
+    <div class="pkg-divider"></div>
+    <div class="pkg-item">✓  섹션 5개 이내</div>
+    <div class="pkg-item">✓  모바일 반응형</div>
+    <div class="pkg-item">✓  기본 SEO 설정</div>
+    <div class="pkg-item">✓  소스코드 전달</div>
+    <div class="pkg-item">✓  수정 1회</div>
+  </div>
+  <div class="pkg pkg2">
+    <div class="pkg-title">DELUXE</div>
+    <div class="pkg-divider"></div>
+    <div class="pkg-item">✓  섹션 8개 이내</div>
+    <div class="pkg-item">✓  모바일 반응형</div>
+    <div class="pkg-item">✓  스크롤 애니메이션</div>
+    <div class="pkg-item">✓  SEO 최적화 (구조화 데이터)</div>
+    <div class="pkg-item">✓  문의 폼 연동</div>
+    <div class="pkg-item">✓  Google Analytics</div>
+    <div class="pkg-item">✓  소스코드 전달</div>
+    <div class="pkg-item">✓  수정 2회</div>
+  </div>
+  <div class="pkg pkg3">
+    <div class="pkg-title">PREMIUM</div>
+    <div class="pkg-divider"></div>
+    <div class="pkg-item">✓  섹션 제한 없음</div>
+    <div class="pkg-item">✓  모바일 반응형</div>
+    <div class="pkg-item">✓  고급 인터랙션</div>
+    <div class="pkg-item">✓  SEO 심화 최적화</div>
+    <div class="pkg-item">✓  문의 폼 + CRM</div>
+    <div class="pkg-item">✓  GA + Search Console</div>
+    <div class="pkg-item">✓  도메인 연결 세팅</div>
+    <div class="pkg-item">✓  소스코드 전달</div>
+    <div class="pkg-item">✓  수정 3회</div>
+    <div class="pkg-item">✓  하자보수 1개월</div>
+  </div>
+  <div class="bottom-img"><img src="images/generated-1772357864257.png" alt="dashboard"></div>
+  <div class="note">※ 프로젝트 규모에 따라 상담 후 견적이 조정될 수 있습니다.<br>※ 결제 전 반드시 크몽 메시지로 상담을 먼저 진행해 주세요.</div>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@300;400;500;600;700;800;900&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 900px; height: 600px; font-family: 'Noto Sans KR', 'Inter', sans-serif; overflow: hidden; position: relative; background: #0F1B2D; }
+  .glow { position: absolute; left: 250px; top: 100px; width: 400px; height: 300px; border-radius: 50%; background: rgba(59,130,246,0.06); }
+  .line { position: absolute; left: 420px; top: 120px; width: 60px; height: 4px; background: #3B82F6; border-radius: 2px; }
+  .badge { position: absolute; left: 50%; top: 150px; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 8px; padding: 8px 20px; border-radius: 20px; background: rgba(59,130,246,0.12); border: 1px solid rgba(59,130,246,0.25); }
+  .badge-dot { width: 6px; height: 6px; border-radius: 50%; background: #3B82F6; }
+  .badge-text { font-family: 'Inter'; font-size: 11px; font-weight: 600; color: #60A5FA; letter-spacing: 2px; }
+  .title { position: absolute; left: 60px; top: 210px; width: 780px; text-align: center; font-size: 36px; font-weight: 800; color: #FFFFFF; letter-spacing: -1px; }
+  .sub { position: absolute; left: 60px; top: 275px; width: 780px; text-align: center; font-size: 16px; color: rgba(255,255,255,0.45); line-height: 1.8; }
+  .cta { position: absolute; left: 50%; top: 380px; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 10px; padding: 16px 44px; border-radius: 8px; background: #3B82F6; }
+  .cta-text { font-size: 16px; font-weight: 700; color: #FFFFFF; letter-spacing: 0.5px; }
+  .cta-arrow { font-family: 'Inter'; font-size: 18px; color: #FFFFFF; }
+  .divider { position: absolute; left: 350px; top: 460px; width: 200px; height: 1px; background: rgba(255,255,255,0.06); }
+  .brand { position: absolute; left: 60px; top: 490px; width: 780px; text-align: center; font-family: 'Inter'; font-size: 18px; font-weight: 900; color: rgba(255,255,255,0.2); letter-spacing: 4px; }
+  .tagline { position: absolute; left: 60px; top: 520px; width: 780px; text-align: center; font-family: 'Inter'; font-size: 10px; font-weight: 500; color: rgba(255,255,255,0.12); letter-spacing: 2px; }
+  .copy { position: absolute; left: 60px; top: 560px; width: 780px; text-align: center; font-family: 'Inter'; font-size: 9px; color: rgba(255,255,255,0.08); }
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="line"></div>
+  <div class="badge"><span class="badge-dot"></span><span class="badge-text">CONTACT US</span></div>
+  <div class="title">프로젝트를 시작해 보세요</div>
+  <div class="sub">크몽 메시지로 요구사항을 보내주시면<br>빠르게 견적과 일정을 안내해 드립니다.</div>
+  <div class="cta"><span class="cta-text">크몽 메시지로 문의하기</span><span class="cta-arrow">→</span></div>
+  <div class="divider"></div>
+  <div class="brand">freemaker</div>
+  <div class="tagline">LANDING PAGE  ·  WEBSITE  ·  WEB APPLICATION</div>
+  <div class="copy">© 2025 freemaker. All rights reserved.</div>
+</body>
+</html>

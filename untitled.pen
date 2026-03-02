@@ -1,0 +1,2789 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "ldpef",
+      "x": -188,
+      "y": -26,
+      "name": "Meta Ad - 프리메이커",
+      "clip": true,
+      "width": 1080,
+      "height": 1350,
+      "fill": "#4A1520",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "qZ1Hu",
+          "x": 0,
+          "y": 0,
+          "name": "Main Content",
+          "width": 1080,
+          "height": 1350,
+          "layout": "vertical",
+          "padding": [
+            60,
+            56,
+            50,
+            56
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "951yb",
+              "name": "topRow",
+              "width": "fill_container",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "SMQyC",
+                  "name": "topLabel",
+                  "fill": "#C9A243",
+                  "content": "프리메이커",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "letterSpacing": 3
+                },
+                {
+                  "type": "rectangle",
+                  "id": "eXKA2",
+                  "name": "topLine",
+                  "fill": "#C9A24366",
+                  "width": "fill_container",
+                  "height": 1.5
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "pOAUt",
+              "name": "subRow",
+              "width": "fill_container",
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "kOyb6",
+                  "name": "subText",
+                  "fill": "#C9A24399",
+                  "content": "홈페이지, 이제 무료로 만드세요",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1.5
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "UUXep",
+              "name": "spacer1",
+              "width": "fill_container",
+              "height": 30
+            },
+            {
+              "type": "rectangle",
+              "id": "mMdzz",
+              "name": "divider1",
+              "fill": "#C9A24380",
+              "width": "fill_container",
+              "height": 2
+            },
+            {
+              "type": "frame",
+              "id": "WaBgG",
+              "name": "spacer2",
+              "width": "fill_container",
+              "height": 12
+            },
+            {
+              "type": "text",
+              "id": "gqWmA",
+              "name": "txt1",
+              "fill": "#C9A243",
+              "content": "홈페이지",
+              "lineHeight": 1,
+              "fontFamily": "Inter",
+              "fontSize": 200,
+              "fontWeight": "900",
+              "letterSpacing": -6
+            },
+            {
+              "type": "frame",
+              "id": "4vW6G",
+              "name": "spacer3",
+              "width": "fill_container",
+              "height": 12
+            },
+            {
+              "type": "rectangle",
+              "id": "ozoYQ",
+              "name": "divider2",
+              "fill": "#C9A24380",
+              "width": "fill_container",
+              "height": 2
+            },
+            {
+              "type": "frame",
+              "id": "tacHM",
+              "name": "spacer4",
+              "width": "fill_container",
+              "height": 12
+            },
+            {
+              "type": "text",
+              "id": "DneXQ",
+              "name": "txt2",
+              "fill": "#C9A243",
+              "content": "0원",
+              "lineHeight": 1,
+              "fontFamily": "Inter",
+              "fontSize": 260,
+              "fontWeight": "900",
+              "letterSpacing": -10
+            },
+            {
+              "type": "frame",
+              "id": "JdURC",
+              "name": "spacer5",
+              "width": "fill_container",
+              "height": 12
+            },
+            {
+              "type": "rectangle",
+              "id": "jcpTP",
+              "name": "divider3",
+              "fill": "#C9A24380",
+              "width": "fill_container",
+              "height": 2
+            },
+            {
+              "type": "frame",
+              "id": "Gmf2j",
+              "name": "spacer6",
+              "width": "fill_container",
+              "height": 12
+            },
+            {
+              "type": "text",
+              "id": "uroZg",
+              "name": "txt3",
+              "fill": "#C9A243",
+              "content": "제작",
+              "lineHeight": 1,
+              "fontFamily": "Inter",
+              "fontSize": 240,
+              "fontWeight": "900",
+              "letterSpacing": -8
+            },
+            {
+              "type": "frame",
+              "id": "NBaHL",
+              "name": "spacer7",
+              "width": "fill_container",
+              "height": 12
+            },
+            {
+              "type": "rectangle",
+              "id": "f90X7",
+              "name": "divider4",
+              "fill": "#C9A24380",
+              "width": "fill_container",
+              "height": 2
+            },
+            {
+              "type": "frame",
+              "id": "YjEgu",
+              "name": "bottomArea",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "justifyContent": "end",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "UwJCW",
+                  "name": "ctaBtn",
+                  "fill": "#C9A243",
+                  "cornerRadius": 2,
+                  "gap": 8,
+                  "padding": [
+                    16,
+                    48
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "X3Axk",
+                      "name": "ctaText",
+                      "fill": "#4A1520",
+                      "content": "무료로 시작하기",
+                      "fontFamily": "Inter",
+                      "fontSize": 17,
+                      "fontWeight": "800",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "Kp3sF",
+                      "name": "ctaArrow",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "arrow-right",
+                      "iconFontFamily": "lucide",
+                      "fill": "#4A1520"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "1TT3y",
+                  "name": "brandUrl",
+                  "fill": "#C9A24366",
+                  "content": "freemaker.kr",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "ntBDR",
+      "x": 1180,
+      "y": 0,
+      "name": "Meta Ad V2 - 프리메이커",
+      "clip": true,
+      "width": 1080,
+      "height": 1080,
+      "fill": "#F2F0ED",
+      "layout": "none",
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "WUF58",
+          "x": 380,
+          "y": 0,
+          "name": "Center Band",
+          "enabled": false,
+          "fill": "#0F1B2D",
+          "width": 320,
+          "height": 1350
+        },
+        {
+          "type": "frame",
+          "id": "PP9uf",
+          "x": 330,
+          "y": 760,
+          "name": "Subtitle BG",
+          "enabled": false,
+          "fill": "#0F1B2D",
+          "cornerRadius": 4,
+          "gap": 12,
+          "padding": [
+            6,
+            20
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "zxOnR",
+              "name": "subtitleText",
+              "fill": "#FFFFFF",
+              "content": "WEBSITE BUILDER",
+              "fontFamily": "Inter",
+              "fontSize": 28,
+              "fontWeight": "700",
+              "letterSpacing": 6
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "yslXG",
+          "x": 0,
+          "y": 0,
+          "name": "BG Photo",
+          "metadata": {
+            "type": "unsplash",
+            "username": "getrodeo",
+            "link": "https://unsplash.com/@getrodeo",
+            "author": "Rodeo Project Management Software"
+          },
+          "clip": true,
+          "width": 1080,
+          "height": 1080,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzIxNzU4OTF8&ixlib=rb-4.1.0&q=80&w=1080",
+            "mode": "fill"
+          }
+        },
+        {
+          "type": "rectangle",
+          "id": "Ygw4r",
+          "x": 0,
+          "y": 0,
+          "name": "Dark Overlay",
+          "fill": "#0F1B2DCC",
+          "width": 1080,
+          "height": 1080
+        },
+        {
+          "type": "frame",
+          "id": "Ym8xF",
+          "x": 0,
+          "y": 0,
+          "name": "Top Bar",
+          "width": 1080,
+          "height": 60,
+          "padding": [
+            16,
+            40
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "blPlI",
+              "name": "topLeft",
+              "fill": "#FFFFFF",
+              "content": "FREEMAKER",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "700",
+              "letterSpacing": 3
+            },
+            {
+              "type": "frame",
+              "id": "xW7Ws",
+              "name": "topCenter",
+              "layout": "vertical",
+              "gap": 2,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "AS310",
+                  "name": "topIcon",
+                  "width": 22,
+                  "height": 22,
+                  "iconFontName": "globe",
+                  "iconFontFamily": "lucide",
+                  "fill": "#FFFFFF"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "xtbiZ",
+              "name": "topRight",
+              "fill": "#FFFFFF66",
+              "content": "FREEMAKER.KR",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "500",
+              "letterSpacing": 2
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "MU0ZM",
+          "x": 44,
+          "y": 70,
+          "name": "Headline Area",
+          "width": 600,
+          "layout": "vertical",
+          "gap": 12,
+          "children": [
+            {
+              "type": "text",
+              "id": "ERNSD",
+              "name": "hsub",
+              "fill": "#FFFFFF66",
+              "content": "WEBSITE BUILDER",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "letterSpacing": 3
+            },
+            {
+              "type": "text",
+              "id": "ZNqVo",
+              "name": "h1",
+              "fill": "#FFFFFF",
+              "content": "아직도",
+              "lineHeight": 1.15,
+              "fontFamily": "Inter",
+              "fontSize": 76,
+              "fontWeight": "900",
+              "letterSpacing": -3
+            },
+            {
+              "type": "text",
+              "id": "HIscS",
+              "name": "h2",
+              "fill": "#FFFFFF",
+              "content": "홈페이지에",
+              "lineHeight": 1.15,
+              "fontFamily": "Inter",
+              "fontSize": 76,
+              "fontWeight": "900",
+              "letterSpacing": -3
+            },
+            {
+              "type": "text",
+              "id": "7nIrL",
+              "name": "h3",
+              "fill": "#FFFFFF",
+              "content": "돈 쓰세요?",
+              "lineHeight": 1.15,
+              "fontFamily": "Inter",
+              "fontSize": 76,
+              "fontWeight": "900",
+              "letterSpacing": -3
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "PoRDm",
+          "x": 0,
+          "y": 550,
+          "name": "Answer Line",
+          "width": 1080,
+          "gap": 10,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "CxskX",
+              "name": "arrow",
+              "fill": "#FFFFFF66",
+              "content": "→",
+              "fontFamily": "Inter",
+              "fontSize": 36,
+              "fontWeight": "300"
+            },
+            {
+              "type": "text",
+              "id": "H0os5",
+              "name": "ansText1",
+              "fill": "#FFFFFF",
+              "content": "프리메이커",
+              "fontFamily": "Inter",
+              "fontSize": 36,
+              "fontWeight": "900",
+              "letterSpacing": -1
+            },
+            {
+              "type": "text",
+              "id": "J8quG",
+              "name": "ansText2",
+              "fill": "#FFFFFFCC",
+              "content": "는",
+              "fontFamily": "Inter",
+              "fontSize": 36,
+              "fontWeight": "900",
+              "letterSpacing": -1
+            },
+            {
+              "type": "text",
+              "id": "0aA18",
+              "name": "ansText3",
+              "fill": "#FFFFFF",
+              "content": "0원",
+              "fontFamily": "Inter",
+              "fontSize": 36,
+              "fontWeight": "900",
+              "letterSpacing": -1
+            },
+            {
+              "type": "text",
+              "id": "7tiGk",
+              "name": "ansText4",
+              "fill": "#FFFFFFCC",
+              "content": "입니다.",
+              "fontFamily": "Inter",
+              "fontSize": 36,
+              "fontWeight": "900",
+              "letterSpacing": -1
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "5rJJQ",
+          "x": 0,
+          "y": 680,
+          "name": "Stats Section",
+          "width": 1080,
+          "height": 150,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#0F1B2D",
+                "position": 0
+              },
+              {
+                "color": "#162540",
+                "position": 1
+              }
+            ]
+          },
+          "padding": [
+            30,
+            60
+          ],
+          "justifyContent": "space_around",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "q8QTA",
+              "name": "stat1",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "HDpeA",
+                  "name": "stat1Label",
+                  "fill": "#FFFFFF66",
+                  "content": "제작비용",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "500",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "frame",
+                  "id": "sRaoW",
+                  "name": "stat1Row",
+                  "gap": 2,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "sMJGC",
+                      "name": "stat1Num",
+                      "fill": "#FFFFFF",
+                      "content": "0",
+                      "lineHeight": 1,
+                      "fontFamily": "Inter",
+                      "fontSize": 72,
+                      "fontWeight": "900",
+                      "letterSpacing": -2
+                    },
+                    {
+                      "type": "text",
+                      "id": "wazvh",
+                      "name": "stat1Unit",
+                      "fill": "#FFFFFF99",
+                      "content": "원",
+                      "fontFamily": "Inter",
+                      "fontSize": 24,
+                      "fontWeight": "600",
+                      "letterSpacing": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "httyG",
+              "name": "stat2",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "N5r7K",
+                  "name": "stat2Label",
+                  "fill": "#FFFFFF66",
+                  "content": "제작시간",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "500",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "frame",
+                  "id": "jF69c",
+                  "name": "stat2Row",
+                  "gap": 2,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "m8dvw",
+                      "name": "stat2Num",
+                      "fill": "#FFFFFF",
+                      "content": "5",
+                      "lineHeight": 1,
+                      "fontFamily": "Inter",
+                      "fontSize": 72,
+                      "fontWeight": "900",
+                      "letterSpacing": -2
+                    },
+                    {
+                      "type": "text",
+                      "id": "9gU5N",
+                      "name": "stat2Unit",
+                      "fill": "#FFFFFF99",
+                      "content": "분",
+                      "fontFamily": "Inter",
+                      "fontSize": 24,
+                      "fontWeight": "600",
+                      "letterSpacing": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "REp1j",
+              "name": "stat3",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "wZNJb",
+                  "name": "stat3Label",
+                  "fill": "#FFFFFF66",
+                  "content": "템플릿",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "500",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "frame",
+                  "id": "Na6GE",
+                  "name": "stat3Row",
+                  "gap": 2,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "kZpYs",
+                      "name": "stat3Num",
+                      "fill": "#FFFFFF",
+                      "content": "100",
+                      "lineHeight": 1,
+                      "fontFamily": "Inter",
+                      "fontSize": 72,
+                      "fontWeight": "900",
+                      "letterSpacing": -2
+                    },
+                    {
+                      "type": "text",
+                      "id": "nUjaa",
+                      "name": "stat3Unit",
+                      "fill": "#FFFFFF99",
+                      "content": "+",
+                      "fontFamily": "Inter",
+                      "fontSize": 24,
+                      "fontWeight": "600",
+                      "letterSpacing": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "apgvk",
+          "x": 0,
+          "y": 830,
+          "name": "Description Section",
+          "width": 1080,
+          "height": 250,
+          "fill": "#0F1B2D",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": [
+            30,
+            80
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "V4U07",
+              "name": "descText",
+              "enabled": false,
+              "fill": "#FFFFFF88",
+              "textGrowth": "fixed-width",
+              "width": 800,
+              "content": "코딩 없이 누구나 전문적인 홈페이지를 만들 수 있는 올인원 웹사이트 빌더. 100개 이상의 프리미엄 템플릿과 드래그앤드롭 에디터로 단 5분 만에 나만의 홈페이지를 완성하세요. 도메인 연결부터 SEO 최적화까지, 프리메이커 하나면 충분합니다.",
+              "lineHeight": 1.7,
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "letterSpacing": 0.5
+            },
+            {
+              "type": "frame",
+              "id": "Wfmjl",
+              "name": "ctaRow",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "0hiLe",
+                  "name": "ctaBtn2",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 6,
+                  "gap": 8,
+                  "padding": [
+                    20,
+                    56
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "hHnKR",
+                      "name": "ctaBtn2Text",
+                      "fill": "#0F1B2D",
+                      "content": "무료로 시작하기",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "800",
+                      "letterSpacing": 1.5
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "0z7qY",
+                      "name": "ctaBtn2Arrow",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "arrow-right",
+                      "iconFontFamily": "lucide",
+                      "fill": "#0F1B2D"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "idrFy",
+              "name": "urlText",
+              "fill": "#FFFFFF44",
+              "content": "freemaker.kr",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "letterSpacing": 2
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "LdhUZ",
+          "x": 1036,
+          "y": 380,
+          "name": "rightText",
+          "rotation": 90,
+          "fill": "#C9A24345",
+          "content": "무료 홈페이지 제작 서비스 | 프리메이커",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal",
+          "letterSpacing": 3
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "jf861",
+      "x": 2410,
+      "y": 0,
+      "name": "프리메이커 포스터",
+      "clip": true,
+      "width": 1080,
+      "height": 1440,
+      "fill": {
+        "type": "gradient",
+        "gradientType": "linear",
+        "enabled": true,
+        "rotation": 135,
+        "size": {
+          "height": 1
+        },
+        "colors": [
+          {
+            "color": "#C5D4E8",
+            "position": 0
+          },
+          {
+            "color": "#D0D8EC",
+            "position": 0.18
+          },
+          {
+            "color": "#DDD5EC",
+            "position": 0.35
+          },
+          {
+            "color": "#E0D0E4",
+            "position": 0.5
+          },
+          {
+            "color": "#DCCAE0",
+            "position": 0.65
+          },
+          {
+            "color": "#D5C8DF",
+            "position": 0.78
+          },
+          {
+            "color": "#CFC5DC",
+            "position": 1
+          }
+        ]
+      },
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "3teQM",
+          "x": 0,
+          "y": 0,
+          "name": "Top Bar",
+          "width": 1080,
+          "height": 70,
+          "padding": [
+            0,
+            40
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "gz8U7",
+              "name": "logo",
+              "fill": "#1a1a2e",
+              "content": "freemaker",
+              "fontFamily": "Inter",
+              "fontSize": 28,
+              "fontWeight": "900",
+              "letterSpacing": -1
+            },
+            {
+              "type": "frame",
+              "id": "0kfAw",
+              "name": "tagsRow",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "gQAKQ",
+                  "name": "tag1",
+                  "fill": "#FFFFFF4D",
+                  "cornerRadius": 4,
+                  "stroke": {
+                    "thickness": 2,
+                    "fill": "#1a1a2e"
+                  },
+                  "gap": 6,
+                  "padding": [
+                    6,
+                    18
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "SzQk0",
+                      "name": "tag1t",
+                      "fill": "#1a1a2e",
+                      "content": "WEBSITE ▾",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "pIpf8",
+                  "name": "tag2",
+                  "fill": "#FFFFFF4D",
+                  "cornerRadius": 4,
+                  "stroke": {
+                    "thickness": 2,
+                    "fill": "#1a1a2e"
+                  },
+                  "gap": 6,
+                  "padding": [
+                    6,
+                    18
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "zveC3",
+                      "name": "tag2t",
+                      "fill": "#1a1a2e",
+                      "content": "DESIGN ▾",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "8zcI8",
+                  "name": "tag3",
+                  "fill": "#FFFFFF4D",
+                  "cornerRadius": 4,
+                  "stroke": {
+                    "thickness": 2,
+                    "fill": "#1a1a2e"
+                  },
+                  "gap": 6,
+                  "padding": [
+                    6,
+                    18
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "WFo4D",
+                      "name": "tag3t",
+                      "fill": "#1a1a2e",
+                      "content": "FREE ▾",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "letterSpacing": 2
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rectangle",
+          "id": "6mFcT",
+          "x": 50,
+          "y": 130,
+          "name": "Selection Box",
+          "width": 540,
+          "height": 300,
+          "stroke": {
+            "thickness": 1.5,
+            "fill": "rgba(26,26,46,0.3)"
+          }
+        },
+        {
+          "type": "frame",
+          "id": "2NABT",
+          "x": 75,
+          "y": 155,
+          "name": "Key M",
+          "width": 110,
+          "height": 110,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 145,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#555568",
+                "position": 0
+              },
+              {
+                "color": "#2a2a3a",
+                "position": 1
+              }
+            ]
+          },
+          "cornerRadius": 12,
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#00000044",
+            "offset": {
+              "x": 0,
+              "y": 6
+            },
+            "blur": 16
+          },
+          "layout": "vertical",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "ZIBPo",
+              "name": "k1t",
+              "fill": "#FFFFFF",
+              "content": "M",
+              "fontFamily": "Inter",
+              "fontSize": 48,
+              "fontWeight": "900"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "S8jJK",
+          "x": 195,
+          "y": 155,
+          "name": "Key A",
+          "width": 110,
+          "height": 110,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 145,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#555568",
+                "position": 0
+              },
+              {
+                "color": "#2a2a3a",
+                "position": 1
+              }
+            ]
+          },
+          "cornerRadius": 12,
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#00000044",
+            "offset": {
+              "x": 0,
+              "y": 6
+            },
+            "blur": 16
+          },
+          "layout": "vertical",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "7wPt5",
+              "name": "k2t",
+              "fill": "#FFFFFF",
+              "content": "A",
+              "fontFamily": "Inter",
+              "fontSize": 48,
+              "fontWeight": "900"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "99Ubd",
+          "x": 315,
+          "y": 155,
+          "name": "Key K",
+          "width": 110,
+          "height": 110,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 145,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#555568",
+                "position": 0
+              },
+              {
+                "color": "#2a2a3a",
+                "position": 1
+              }
+            ]
+          },
+          "cornerRadius": 12,
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#00000044",
+            "offset": {
+              "x": 0,
+              "y": 6
+            },
+            "blur": 16
+          },
+          "layout": "vertical",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "3wccf",
+              "name": "k3t",
+              "fill": "#FFFFFF",
+              "content": "K",
+              "fontFamily": "Inter",
+              "fontSize": 48,
+              "fontWeight": "900"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "akFmI",
+          "x": 435,
+          "y": 155,
+          "name": "Key E",
+          "width": 110,
+          "height": 110,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 145,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#555568",
+                "position": 0
+              },
+              {
+                "color": "#2a2a3a",
+                "position": 1
+              }
+            ]
+          },
+          "cornerRadius": 12,
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#00000044",
+            "offset": {
+              "x": 0,
+              "y": 6
+            },
+            "blur": 16
+          },
+          "layout": "vertical",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "2QYuq",
+              "name": "k4t",
+              "fill": "#FFFFFF",
+              "content": "E",
+              "fontFamily": "Inter",
+              "fontSize": 48,
+              "fontWeight": "900"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "E00l0",
+          "x": 590,
+          "y": 144,
+          "name": "YOUR",
+          "fill": "#1a1a2e",
+          "content": "YOUR",
+          "fontFamily": "Inter",
+          "fontSize": 108,
+          "fontWeight": "900",
+          "letterSpacing": -4
+        },
+        {
+          "type": "text",
+          "id": "CB35S",
+          "x": 590,
+          "y": 274,
+          "name": "OWN",
+          "fill": "#1a1a2e",
+          "content": "OWN",
+          "fontFamily": "Inter",
+          "fontSize": 108,
+          "fontWeight": "900",
+          "letterSpacing": -4
+        },
+        {
+          "type": "frame",
+          "id": "14Swx",
+          "x": 75,
+          "y": 295,
+          "name": "Key Y",
+          "width": 110,
+          "height": 110,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 145,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#555568",
+                "position": 0
+              },
+              {
+                "color": "#2a2a3a",
+                "position": 1
+              }
+            ]
+          },
+          "cornerRadius": 12,
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#00000044",
+            "offset": {
+              "x": 0,
+              "y": 6
+            },
+            "blur": 16
+          },
+          "layout": "vertical",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "7wGJc",
+              "name": "k5t",
+              "fill": "#FFFFFF",
+              "content": "Y",
+              "fontFamily": "Inter",
+              "fontSize": 48,
+              "fontWeight": "900"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "0BbRe",
+          "x": 195,
+          "y": 295,
+          "name": "Key O",
+          "width": 110,
+          "height": 110,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 145,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#555568",
+                "position": 0
+              },
+              {
+                "color": "#2a2a3a",
+                "position": 1
+              }
+            ]
+          },
+          "cornerRadius": 12,
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#00000044",
+            "offset": {
+              "x": 0,
+              "y": 6
+            },
+            "blur": 16
+          },
+          "layout": "vertical",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "G22Yu",
+              "name": "k6t",
+              "fill": "#FFFFFF",
+              "content": "O",
+              "fontFamily": "Inter",
+              "fontSize": 48,
+              "fontWeight": "900"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "oR3UJ",
+          "x": 320,
+          "y": 284,
+          "name": "WEB",
+          "fill": "#1a1a2e",
+          "content": "WEB",
+          "fontFamily": "Inter",
+          "fontSize": 108,
+          "fontWeight": "900",
+          "letterSpacing": -4
+        },
+        {
+          "type": "text",
+          "id": "PMa3E",
+          "x": 321,
+          "y": 389,
+          "name": "SITE",
+          "fill": "#1a1a2e",
+          "content": "SITE",
+          "fontFamily": "Inter",
+          "fontSize": 108,
+          "fontWeight": "900",
+          "letterSpacing": -4
+        },
+        {
+          "type": "text",
+          "id": "Pbh9f",
+          "x": 75,
+          "y": 566,
+          "name": "Subtitle",
+          "fill": "#1a1a2e",
+          "content": "START BUILDING @ 0₩",
+          "fontFamily": "Inter",
+          "fontSize": 32,
+          "fontWeight": "800",
+          "letterSpacing": 5
+        },
+        {
+          "type": "icon_font",
+          "id": "MAvFH",
+          "x": 739,
+          "y": 379,
+          "name": "Cursor",
+          "width": 80,
+          "height": 80,
+          "iconFontName": "mouse-pointer",
+          "iconFontFamily": "lucide",
+          "fill": "#1a1a2e"
+        },
+        {
+          "type": "frame",
+          "id": "Wb6UP",
+          "x": 40,
+          "y": 586,
+          "name": "Desc Box",
+          "width": 1000,
+          "fill": "rgba(255,255,255,0.25)",
+          "cornerRadius": 12,
+          "stroke": {
+            "thickness": 1,
+            "fill": "rgba(255,255,255,0.4)"
+          },
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            36,
+            40
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "jFtlo",
+              "name": "descTitle",
+              "fill": "#1a1a2e",
+              "textGrowth": "fixed-width-height",
+              "width": 686,
+              "height": 63,
+              "content": "홈페이지/랜딩페이지 무료로 만들어드립니다",
+              "fontFamily": "Inter",
+              "fontSize": 36,
+              "fontWeight": "900",
+              "letterSpacing": 1
+            },
+            {
+              "type": "text",
+              "id": "EMuqV",
+              "name": "descBody",
+              "fill": "rgba(26,26,46,0.6)",
+              "textGrowth": "fixed-width",
+              "width": 900,
+              "content": "드래그앤드롭으로 나만의 홈페이지를 만들어보세요. 100개 이상의 프리미엄 템플릿으로 단 5분이면 완성됩니다.",
+              "lineHeight": 1.8,
+              "fontFamily": "Inter",
+              "fontSize": 18
+            },
+            {
+              "type": "frame",
+              "id": "8W5I6",
+              "name": "feats",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "vA74F",
+                  "name": "f1",
+                  "fill": "#1a1a2e",
+                  "content": "● 무료 제작",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "HPhwr",
+                  "name": "f2",
+                  "fill": "#1a1a2e",
+                  "content": "● 100+ 템플릿",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "GrRGZ",
+                  "name": "f3",
+                  "fill": "#1a1a2e",
+                  "content": "● 반응형 웹사이트",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "0ekfS",
+                  "name": "f4",
+                  "fill": "#1a1a2e",
+                  "content": "● SEO 최적화",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "700"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "QaWCl",
+          "x": 0,
+          "y": 1301,
+          "name": "Bottom Bar",
+          "width": 1080,
+          "height": 120,
+          "padding": [
+            0,
+            40,
+            30,
+            40
+          ],
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "type": "frame",
+              "id": "wvDqk",
+              "name": "Web Column",
+              "layout": "vertical",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "UpmKZ",
+                  "name": "webLabel",
+                  "fill": "#1a1a2e",
+                  "content": "월 구독료",
+                  "fontFamily": "Noto Sans KR",
+                  "fontSize": 16,
+                  "fontWeight": "800",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "MSACv",
+                  "name": "hostingTxt",
+                  "fill": "rgba(26,26,46,0.6)",
+                  "content": "호스팅+도메인 비용 포함",
+                  "textAlign": "center",
+                  "fontFamily": "Noto Sans KR",
+                  "fontSize": 11
+                },
+                {
+                  "type": "text",
+                  "id": "DDk75",
+                  "name": "webUrl",
+                  "fill": "#1a1a2e",
+                  "content": "5만원",
+                  "lineHeight": 1.5,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 28,
+                  "fontWeight": "900"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "6zSLv",
+              "name": "Contact Column",
+              "layout": "vertical",
+              "gap": 4,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "g93Ff",
+                  "name": "contactLabel",
+                  "fill": "#1a1a2e",
+                  "content": "CONTACT",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "800",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "44Ka1",
+                  "name": "contactEmail",
+                  "fill": "#1a1a2e",
+                  "content": "freemaker0070@gmail.com",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "800",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "oHYof",
+                  "name": "contactDesc",
+                  "fill": "rgba(26,26,46,0.6)",
+                  "content": "문의는 이메일로\n보내주세요",
+                  "lineHeight": 1.5,
+                  "textAlign": "right",
+                  "fontFamily": "Inter",
+                  "fontSize": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "clCUJ",
+          "x": 382,
+          "y": 1145,
+          "name": "CTA Button",
+          "fill": "#1a1a2e",
+          "cornerRadius": 60,
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#1a1a2e4D",
+            "offset": {
+              "x": 0,
+              "y": 4
+            },
+            "blur": 20
+          },
+          "gap": 12,
+          "padding": [
+            22,
+            64
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "ieFsG",
+              "name": "ctaTxt",
+              "fill": "#FFFFFF",
+              "content": "무료로 시작하기",
+              "fontFamily": "Noto Sans KR",
+              "fontSize": 22,
+              "fontWeight": "800",
+              "letterSpacing": 1
+            },
+            {
+              "type": "text",
+              "id": "klGtk",
+              "name": "ctaArrow",
+              "fill": "#FFFFFF",
+              "content": "→",
+              "fontFamily": "Inter",
+              "fontSize": 22,
+              "fontWeight": "600"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "HEcIY",
+      "x": 3606,
+      "y": 0,
+      "name": "프리메이커 맥 포스터",
+      "clip": true,
+      "width": 1080,
+      "height": 1440,
+      "fill": "#1a1a2e",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "i6gUD",
+          "x": 0,
+          "y": 0,
+          "name": "BG Photo",
+          "metadata": {
+            "type": "unsplash",
+            "username": "walling",
+            "link": "https://unsplash.com/@walling",
+            "author": "Walling"
+          },
+          "width": 1080,
+          "height": 1440,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "https://images.unsplash.com/photo-1601225998165-be1f75bfc94b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzIxNzk2Mzl8&ixlib=rb-4.1.0&q=80&w=1080",
+            "mode": "fill"
+          }
+        },
+        {
+          "type": "rectangle",
+          "id": "jtfGE",
+          "x": 0,
+          "y": 0,
+          "name": "BG Overlay",
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#ffffff10",
+                "position": 0
+              },
+              {
+                "color": "#ffffff05",
+                "position": 0.35
+              },
+              {
+                "color": "#00000010",
+                "position": 0.6
+              },
+              {
+                "color": "#0F142388",
+                "position": 0.82
+              },
+              {
+                "color": "#0F1423E0",
+                "position": 1
+              }
+            ]
+          },
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "type": "rectangle",
+          "id": "KAp0S",
+          "x": 0,
+          "y": 600,
+          "name": "Text BG",
+          "fill": "rgba(0,0,0,0.65)",
+          "width": 1080,
+          "height": 220
+        },
+        {
+          "type": "text",
+          "id": "8XNhQ",
+          "x": 0,
+          "y": 900,
+          "name": "Headline",
+          "fill": "#FFFFFF",
+          "stroke": {
+            "thickness": 0,
+            "fill": "transparent"
+          },
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "rgba(0,0,0,0.5)",
+            "offset": {
+              "x": 0,
+              "y": 2
+            },
+            "blur": 10
+          },
+          "textGrowth": "fixed-width",
+          "width": 1080,
+          "content": "홈페이지,\n아직도 비싸다고요?",
+          "lineHeight": 1.25,
+          "textAlign": "center",
+          "fontFamily": "Noto Serif KR",
+          "fontSize": 80,
+          "fontWeight": "900",
+          "letterSpacing": -2
+        },
+        {
+          "type": "frame",
+          "id": "Bm2C3",
+          "x": 0,
+          "y": 1220,
+          "name": "Bottom",
+          "width": 1080,
+          "height": 220,
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            0,
+            50,
+            40,
+            50
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "kmIq8",
+              "name": "logo",
+              "fill": "#FFFFFF",
+              "content": "freemaker",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 48,
+              "fontWeight": "900",
+              "letterSpacing": -1
+            },
+            {
+              "type": "frame",
+              "id": "D5Wrv",
+              "name": "Spec Row",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "luqVq",
+                  "name": "t1",
+                  "fill": "#FFFFFF",
+                  "content": "홈페이지 제작",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "5It1D",
+                  "name": "d1",
+                  "fill": "rgba(255,255,255,0.4)",
+                  "content": "+",
+                  "fontFamily": "Inter",
+                  "fontSize": 16
+                },
+                {
+                  "type": "text",
+                  "id": "900G2",
+                  "name": "t2",
+                  "fill": "#FFFFFF",
+                  "content": "호스팅·도메인",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "emsfr",
+                  "name": "d2",
+                  "fill": "rgba(255,255,255,0.4)",
+                  "content": "+",
+                  "fontFamily": "Inter",
+                  "fontSize": 16
+                },
+                {
+                  "type": "text",
+                  "id": "hlD6b",
+                  "name": "t3",
+                  "fill": "#FFFFFF",
+                  "content": "반응형 웹사이트",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "rcyqt",
+                  "name": "d3",
+                  "fill": "rgba(255,255,255,0.4)",
+                  "content": "=",
+                  "fontFamily": "Inter",
+                  "fontSize": 16
+                },
+                {
+                  "type": "text",
+                  "id": "ycUUj",
+                  "name": "t4",
+                  "fill": "#FFFFFF",
+                  "content": "월 5만원",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "900"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "EhQvN",
+              "name": "contact",
+              "fill": "rgba(255,255,255,0.35)",
+              "content": "freemaker0070@gmail.com",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "letterSpacing": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "ZZAdC",
+      "x": 4786,
+      "y": 0,
+      "name": "프리메이커 드라마 포스터",
+      "clip": true,
+      "width": 1080,
+      "height": 1440,
+      "fill": "#6B7A3F",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "Y1Pcp",
+          "x": 250,
+          "y": 100,
+          "name": "Person",
+          "metadata": {
+            "type": "unsplash",
+            "username": "brookecagle",
+            "link": "https://unsplash.com/@brookecagle",
+            "author": "Brooke Cagle"
+          },
+          "width": 830,
+          "height": 950,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "https://images.unsplash.com/photo-1601933973783-43cf8a7d4c5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzIxODM5NTF8&ixlib=rb-4.1.0&q=80&w=1080",
+            "mode": "fill"
+          }
+        },
+        {
+          "type": "text",
+          "id": "nAGuz",
+          "x": 300,
+          "y": 80,
+          "name": "wm1",
+          "fill": "rgba(0,0,0,0.13)",
+          "content": "FREEMAKER",
+          "fontFamily": "Inter",
+          "fontSize": 100,
+          "fontWeight": "900",
+          "letterSpacing": 3
+        },
+        {
+          "type": "text",
+          "id": "gtJli",
+          "x": 200,
+          "y": 210,
+          "name": "wm2",
+          "fill": "rgba(255,255,255,0.07)",
+          "content": "FREEMAKER",
+          "fontFamily": "Inter",
+          "fontSize": 100,
+          "fontWeight": "900",
+          "letterSpacing": 3
+        },
+        {
+          "type": "text",
+          "id": "etHyZ",
+          "x": 340,
+          "y": 340,
+          "name": "wm3",
+          "fill": "rgba(0,0,0,0.13)",
+          "content": "FREEMAKER",
+          "fontFamily": "Inter",
+          "fontSize": 100,
+          "fontWeight": "900",
+          "letterSpacing": 3
+        },
+        {
+          "type": "text",
+          "id": "C2qY1",
+          "x": 160,
+          "y": 470,
+          "name": "wm4",
+          "fill": "rgba(255,255,255,0.07)",
+          "content": "FREEMAKER",
+          "fontFamily": "Inter",
+          "fontSize": 100,
+          "fontWeight": "900",
+          "letterSpacing": 3
+        },
+        {
+          "type": "text",
+          "id": "jTOWX",
+          "x": 380,
+          "y": 600,
+          "name": "wm5",
+          "fill": "rgba(0,0,0,0.13)",
+          "content": "FREEMAKER",
+          "fontFamily": "Inter",
+          "fontSize": 100,
+          "fontWeight": "900",
+          "letterSpacing": 3
+        },
+        {
+          "type": "text",
+          "id": "6TV07",
+          "x": 240,
+          "y": 730,
+          "name": "wm6",
+          "fill": "rgba(255,255,255,0.07)",
+          "content": "FREEMAKER",
+          "fontFamily": "Inter",
+          "fontSize": 100,
+          "fontWeight": "900",
+          "letterSpacing": 3
+        },
+        {
+          "type": "text",
+          "id": "Jx3KK",
+          "x": 300,
+          "y": 860,
+          "name": "wm7",
+          "fill": "rgba(0,0,0,0.13)",
+          "content": "FREEMAKER",
+          "fontFamily": "Inter",
+          "fontSize": 100,
+          "fontWeight": "900",
+          "letterSpacing": 3
+        },
+        {
+          "type": "rectangle",
+          "id": "N1PMJ",
+          "x": 250,
+          "y": 700,
+          "name": "fadeOverlay",
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "rgba(107,122,63,0)",
+                "position": 0
+              },
+              {
+                "color": "#6B7A3F",
+                "position": 1
+              }
+            ]
+          },
+          "width": 830,
+          "height": 350
+        },
+        {
+          "type": "rectangle",
+          "id": "bU0aT",
+          "x": 0,
+          "y": 1020,
+          "name": "btmGrad",
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "rgba(107,122,63,0)",
+                "position": 0
+              },
+              {
+                "color": "#4A5528",
+                "position": 0.3
+              },
+              {
+                "color": "#3D4720",
+                "position": 1
+              }
+            ]
+          },
+          "width": 1080,
+          "height": 420
+        },
+        {
+          "type": "frame",
+          "id": "1Egrq",
+          "x": 50,
+          "y": 55,
+          "name": "bubble",
+          "fill": "#F5A623",
+          "cornerRadius": [
+            20,
+            20,
+            20,
+            4
+          ],
+          "layout": "vertical",
+          "gap": 10,
+          "padding": [
+            24,
+            32
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "gNKIh",
+              "name": "bText",
+              "fill": "#1a1a1a",
+              "content": "사장님,\n이게 무료라고요?",
+              "lineHeight": 1.35,
+              "fontFamily": "Noto Sans KR",
+              "fontSize": 30,
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "UtdSB",
+              "name": "bTags",
+              "fill": "rgba(0,0,0,0.4)",
+              "content": "#무료홈페이지 #반응형웹\n#코딩불필요 #5분완성",
+              "lineHeight": 1.7,
+              "fontFamily": "Noto Sans KR",
+              "fontSize": 14,
+              "fontWeight": "600"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "ecc2a",
+          "x": 55,
+          "y": 310,
+          "name": "leftRole",
+          "fill": "rgba(255,255,255,0.45)",
+          "content": "홈페이지 못 만드는",
+          "fontFamily": "Noto Sans KR",
+          "fontSize": 15,
+          "fontWeight": "500"
+        },
+        {
+          "type": "text",
+          "id": "2JBM9",
+          "x": 55,
+          "y": 335,
+          "name": "leftTitle",
+          "fill": "rgba(255,255,255,0.65)",
+          "content": "코딩 1도 모르는 사장님",
+          "fontFamily": "Noto Sans KR",
+          "fontSize": 17,
+          "fontWeight": "600"
+        },
+        {
+          "type": "frame",
+          "id": "M7WWf",
+          "x": 55,
+          "y": 365,
+          "name": "nameTag",
+          "fill": "#F5A623",
+          "cornerRadius": 4,
+          "padding": [
+            8,
+            20
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "xqR8z",
+              "name": "nameText",
+              "fill": "#1a1a1a",
+              "content": "프리메이커",
+              "fontFamily": "Noto Sans KR",
+              "fontSize": 22,
+              "fontWeight": "900"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "Mb7wP",
+          "x": 55,
+          "y": 1070,
+          "name": "subLabel",
+          "fill": "rgba(255,255,255,0.4)",
+          "content": "WEBSITE BUILDER",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "700",
+          "letterSpacing": 5
+        },
+        {
+          "type": "text",
+          "id": "cYIAj",
+          "x": 55,
+          "y": 1210,
+          "name": "subTitle",
+          "fill": "rgba(255,255,255,0.55)",
+          "content": "본격 무료 홈페이지 빌더",
+          "fontFamily": "Noto Sans KR",
+          "fontSize": 20,
+          "fontWeight": "600"
+        },
+        {
+          "type": "rectangle",
+          "id": "JAgRy",
+          "x": 55,
+          "y": 1260,
+          "name": "divLine",
+          "fill": "rgba(255,255,255,0.12)",
+          "width": 970,
+          "height": 1
+        },
+        {
+          "type": "text",
+          "id": "c0zK3",
+          "x": 55,
+          "y": 1280,
+          "name": "dateText",
+          "fill": "rgba(255,255,255,0.45)",
+          "content": "지금 바로 시작 · freemaker.kr",
+          "fontFamily": "Inter",
+          "fontSize": 15,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "QMAMI",
+          "x": 55,
+          "y": 1315,
+          "name": "emailText",
+          "fill": "rgba(255,255,255,0.25)",
+          "content": "문의 freemaker0070@gmail.com",
+          "fontFamily": "Inter",
+          "fontSize": 11
+        },
+        {
+          "type": "text",
+          "id": "ZJxeA",
+          "x": 880,
+          "y": 1280,
+          "name": "logoText",
+          "fill": "rgba(255,255,255,0.5)",
+          "content": "freemaker",
+          "fontFamily": "Inter",
+          "fontSize": 22,
+          "fontWeight": "900"
+        },
+        {
+          "type": "frame",
+          "id": "jdg5E",
+          "x": 55,
+          "y": 1100,
+          "name": "titleRow",
+          "children": [
+            {
+              "type": "text",
+              "id": "TFgAI",
+              "name": "t1",
+              "fill": "#FFFFFF",
+              "content": "홈페이지",
+              "fontFamily": "Noto Sans KR",
+              "fontSize": 80,
+              "fontWeight": "900",
+              "letterSpacing": -4
+            },
+            {
+              "type": "text",
+              "id": "hac2e",
+              "name": "t2",
+              "fill": "#F5A623",
+              "content": "가",
+              "fontFamily": "Noto Sans KR",
+              "fontSize": 80,
+              "fontWeight": "900",
+              "letterSpacing": -2,
+              "fontStyle": "italic"
+            },
+            {
+              "type": "text",
+              "id": "9LnQW",
+              "name": "t3",
+              "fill": "#FFFFFF",
+              "content": " 체질",
+              "fontFamily": "Noto Sans KR",
+              "fontSize": 80,
+              "fontWeight": "900",
+              "letterSpacing": -4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "BAY09",
+      "x": 5966,
+      "y": 0,
+      "name": "프리메이커 뉴스속보",
+      "clip": true,
+      "width": 1080,
+      "height": 1080,
+      "fill": "#2A2A3A",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "ZB2Cl",
+          "x": 0,
+          "y": 0,
+          "name": "Hamster Reporter",
+          "width": 1080,
+          "height": 1080,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1772184353740.png",
+            "mode": "fill"
+          }
+        },
+        {
+          "type": "frame",
+          "id": "NCB1p",
+          "x": 30,
+          "y": 25,
+          "name": "liveBadge",
+          "fill": "rgba(0,0,0,0.6)",
+          "cornerRadius": 6,
+          "gap": 8,
+          "padding": [
+            8,
+            16
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "ellipse",
+              "id": "scOUe",
+              "name": "liveCircle",
+              "fill": "#FF3B30",
+              "width": 10,
+              "height": 10
+            },
+            {
+              "type": "text",
+              "id": "AM54f",
+              "name": "liveText",
+              "fill": "#FFFFFF",
+              "content": "LIVE",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "900",
+              "letterSpacing": 2
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "hMdsZ",
+          "x": 840,
+          "y": 28,
+          "name": "logo",
+          "fill": "#FFFFFF",
+          "content": "freemaker",
+          "fontFamily": "Inter",
+          "fontSize": 28,
+          "fontWeight": "900",
+          "letterSpacing": -1
+        },
+        {
+          "type": "text",
+          "id": "Ns8jL",
+          "x": 880,
+          "y": 60,
+          "name": "logoSub",
+          "fill": "rgba(255,255,255,0.5)",
+          "content": "freemaker.kr",
+          "fontFamily": "Inter",
+          "fontSize": 12,
+          "fontWeight": "500"
+        },
+        {
+          "type": "frame",
+          "id": "t6T8A",
+          "x": 30,
+          "y": 120,
+          "name": "Website Preview",
+          "metadata": {
+            "type": "unsplash",
+            "username": "markusspiske",
+            "link": "https://unsplash.com/@markusspiske",
+            "author": "Markus Spiske"
+          },
+          "width": 380,
+          "height": 260,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "https://images.unsplash.com/photo-1567581634552-3ed9154ae627?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzIxODQzMTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+            "mode": "fill"
+          },
+          "cornerRadius": 8,
+          "stroke": {
+            "thickness": 2,
+            "fill": "rgba(255,255,255,0.3)"
+          }
+        },
+        {
+          "type": "frame",
+          "id": "vbtHk",
+          "x": 30,
+          "y": 340,
+          "name": "webLabel",
+          "width": 380,
+          "height": 44,
+          "fill": "#C0392B",
+          "cornerRadius": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "padding": [
+            8,
+            16
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "DgboY",
+              "name": "webLabelText",
+              "fill": "#FFFFFF",
+              "content": "그냥 홈페이지도 아닌 '무료 홈페이지'",
+              "fontFamily": "Noto Sans KR",
+              "fontSize": 16,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "GwOOg",
+          "x": 30,
+          "y": 850,
+          "name": "newsBadge",
+          "fill": "#C0392B",
+          "cornerRadius": 4,
+          "padding": [
+            10,
+            24
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "mL87a",
+              "name": "newsBadgeText",
+              "fill": "#FFFFFF",
+              "content": "뉴스속보",
+              "fontFamily": "Noto Sans KR",
+              "fontSize": 22,
+              "fontWeight": "900"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "hkrsE",
+          "x": 0,
+          "y": 905,
+          "name": "tickerBar",
+          "width": 1080,
+          "height": 130,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 8,
+          "padding": [
+            12,
+            30
+          ],
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "albG7",
+              "name": "tickerText",
+              "fill": "#111111",
+              "content": "'무료홈페이지' 제작 서비스 시작해...",
+              "fontFamily": "Noto Sans KR",
+              "fontSize": 42,
+              "fontWeight": "900",
+              "letterSpacing": -1
+            },
+            {
+              "type": "text",
+              "id": "uM9xR",
+              "name": "tickerSub",
+              "fill": "rgba(0,0,0,0.5)",
+              "content": "@홈페이지 필요한 사장님 친구 태그하기",
+              "fontFamily": "Noto Sans KR",
+              "fontSize": 14,
+              "fontWeight": "500"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "4uaHD",
+          "x": 30,
+          "y": 1025,
+          "name": "reportBtn",
+          "fill": "rgba(0,0,0,0.5)",
+          "cornerRadius": 4,
+          "padding": [
+            6,
+            14
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "lm0hy",
+              "name": "reportText",
+              "fill": "#FFFFFF",
+              "content": "제보하기",
+              "fontFamily": "Noto Sans KR",
+              "fontSize": 12,
+              "fontWeight": "600"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "W341Q",
+      "x": 7146,
+      "y": 0,
+      "name": "크몽 메인이미지",
+      "clip": true,
+      "width": 652,
+      "height": 488,
+      "fill": "#1B2030",
+      "layout": "none",
+      "children": [
+        {
+          "type": "rectangle",
+          "cornerRadius": 16,
+          "id": "eWBfh",
+          "x": 270,
+          "y": 8,
+          "name": "shadowBox",
+          "fill": "rgba(255,255,255,0.05)",
+          "width": 375,
+          "height": 470
+        },
+        {
+          "type": "frame",
+          "id": "FjE2J",
+          "x": 280,
+          "y": 15,
+          "name": "Portfolio BG",
+          "metadata": {
+            "type": "unsplash",
+            "username": "philipsfuture",
+            "link": "https://unsplash.com/@philipsfuture",
+            "author": "Philip Oroni"
+          },
+          "width": 360,
+          "height": 455,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "https://images.unsplash.com/photo-1660152144090-d01473399b35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzIxODYxMDV8&ixlib=rb-4.1.0&q=80&w=1080",
+            "mode": "fill"
+          },
+          "cornerRadius": 8
+        },
+        {
+          "type": "frame",
+          "id": "ORyuy",
+          "x": 380,
+          "y": 60,
+          "name": "Portfolio BG2",
+          "metadata": {
+            "type": "unsplash",
+            "username": "typerium",
+            "link": "https://unsplash.com/@typerium",
+            "author": "Typerium App"
+          },
+          "width": 250,
+          "height": 370,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "https://images.unsplash.com/photo-1663153204614-6dfc8feebbf9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzIxODYxMDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+            "mode": "fill"
+          },
+          "cornerRadius": 8,
+          "stroke": {
+            "thickness": 1,
+            "fill": "rgba(0,0,0,0.08)"
+          }
+        },
+        {
+          "type": "rectangle",
+          "id": "d4lm1",
+          "x": 0,
+          "y": 0,
+          "name": "leftOverlay",
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 90,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#1B2030",
+                "position": 0
+              },
+              {
+                "color": "#1B2030",
+                "position": 0.4
+              },
+              {
+                "color": "rgba(27,32,48,0)",
+                "position": 1
+              }
+            ]
+          },
+          "width": 300,
+          "height": 488
+        },
+        {
+          "type": "text",
+          "id": "2HXYB",
+          "x": 50,
+          "y": 60,
+          "name": "mainTitle",
+          "fill": "#FFFFFF",
+          "content": "홈페이지 제작\n전문가가 만듭니다",
+          "lineHeight": 1.35,
+          "fontFamily": "Noto Sans KR",
+          "fontSize": 36,
+          "fontWeight": "900",
+          "letterSpacing": -1
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 2,
+          "id": "nYCl0",
+          "x": 50,
+          "y": 195,
+          "name": "accent",
+          "fill": "#00D26A",
+          "width": 40,
+          "height": 4
+        },
+        {
+          "type": "frame",
+          "id": "uRQXu",
+          "x": 50,
+          "y": 220,
+          "name": "tag1",
+          "fill": "#00D26A",
+          "cornerRadius": 20,
+          "padding": [
+            8,
+            16
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "3IHrJ",
+              "name": "tag1t",
+              "fill": "#FFFFFF",
+              "content": "기획부터 개발까지 올인원",
+              "fontFamily": "Noto Sans KR",
+              "fontSize": 13,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bwebo",
+          "x": 50,
+          "y": 262,
+          "name": "tag2",
+          "fill": "rgba(0,210,106,0.15)",
+          "cornerRadius": 20,
+          "padding": [
+            8,
+            16
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "jqxGh",
+              "name": "tag2t",
+              "fill": "#00D26A",
+              "content": "반응형 100% 지원",
+              "fontFamily": "Noto Sans KR",
+              "fontSize": 13,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "6edtX",
+          "x": 50,
+          "y": 304,
+          "name": "tag3",
+          "fill": "rgba(0,210,106,0.15)",
+          "cornerRadius": 20,
+          "padding": [
+            8,
+            16
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "ePEJZ",
+              "name": "tag3t",
+              "fill": "#00D26A",
+              "content": "전환율 중심 맞춤 제작",
+              "fontFamily": "Noto Sans KR",
+              "fontSize": 13,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "UDBum",
+          "x": 50,
+          "y": 420,
+          "name": "brandLogo",
+          "fill": "#FFFFFF",
+          "content": "freemaker",
+          "fontFamily": "Inter",
+          "fontSize": 20,
+          "fontWeight": "900",
+          "letterSpacing": -0.5
+        },
+        {
+          "type": "text",
+          "id": "ze7x6",
+          "x": 50,
+          "y": 448,
+          "name": "brandSub",
+          "fill": "rgba(255,255,255,0.35)",
+          "content": "WEBSITE BUILDER",
+          "fontFamily": "Inter",
+          "fontSize": 9,
+          "fontWeight": "600",
+          "letterSpacing": 3
+        },
+        {
+          "type": "text",
+          "id": "3drIG",
+          "x": 440,
+          "y": 458,
+          "name": "contactText",
+          "fill": "rgba(255,255,255,0.3)",
+          "content": "freemaker0070@gmail.com",
+          "fontFamily": "Inter",
+          "fontSize": 10
+        }
+      ]
+    }
+  ]
+}

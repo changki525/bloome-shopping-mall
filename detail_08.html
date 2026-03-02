@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@300;400;500;600;700;800;900&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 900px; height: 800px; font-family: 'Noto Sans KR', 'Inter', sans-serif; overflow: hidden; position: relative; background: #0F1B2D; }
+  .top-line { position: absolute; left: 60px; top: 60px; width: 60px; height: 4px; background: #3B82F6; border-radius: 2px; }
+  .label { position: absolute; left: 60px; top: 85px; font-family: 'Inter'; font-size: 12px; font-weight: 600; color: #60A5FA; letter-spacing: 3px; }
+  .title { position: absolute; left: 60px; top: 120px; font-size: 36px; font-weight: 800; color: #FFFFFF; letter-spacing: -1px; }
+  .divider { position: absolute; left: 60px; top: 190px; width: 780px; height: 1px; background: rgba(255,255,255,0.08); }
+  .notice { position: absolute; left: 60px; width: 780px; height: 70px; border-radius: 10px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); }
+  .n-num { position: absolute; left: 20px; top: 12px; font-family: 'Inter'; font-size: 14px; font-weight: 800; color: #3B82F6; }
+  .n-txt { position: absolute; left: 20px; top: 35px; font-size: 14px; font-weight: 500; color: rgba(255,255,255,0.7); }
+  .n1 { top: 230px; } .n2 { top: 315px; } .n3 { top: 400px; } .n4 { top: 485px; } .n5 { top: 570px; }
+  .bottom-img { position: absolute; left: 360px; top: 660px; width: 480px; height: 100px; border-radius: 12px; overflow: hidden; }
+  .bottom-img img { width: 100%; height: 100%; object-fit: cover; }
+  .brand { position: absolute; left: 60px; top: 700px; font-family: 'Inter'; font-size: 14px; font-weight: 800; color: rgba(255,255,255,0.15); letter-spacing: 4px; }
+  .brand-sub { position: absolute; left: 60px; top: 725px; font-family: 'Inter'; font-size: 10px; font-weight: 600; color: rgba(255,255,255,0.12); letter-spacing: 3px; }
+</style>
+</head>
+<body>
+  <div class="top-line"></div>
+  <div class="label">NOTICE</div>
+  <div class="title">주문 전 안내사항</div>
+  <div class="divider"></div>
+  <div class="notice n1"><span class="n-num">01</span><span class="n-txt">주문 전 크몽 메시지로 요구사항을 먼저 전달해 주세요.</span></div>
+  <div class="notice n2"><span class="n-num">02</span><span class="n-txt">레퍼런스 사이트나 벤치마킹 자료가 있으면 작업이 빨라집니다.</span></div>
+  <div class="notice n3"><span class="n-num">03</span><span class="n-txt">텍스트, 이미지 등 콘텐츠는 의뢰인이 준비해 주셔야 합니다.</span></div>
+  <div class="notice n4"><span class="n-num">04</span><span class="n-txt">수정은 시안 확인 후 2회까지 무료로 제공됩니다.</span></div>
+  <div class="notice n5"><span class="n-num">05</span><span class="n-txt">완성된 소스코드와 배포 가이드를 함께 전달해 드립니다.</span></div>
+  <div class="bottom-img"><img src="https://images.unsplash.com/photo-1698047681820-f26b00b6c639?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1080&q=80" alt="consultation"></div>
+  <div class="brand">freemaker</div>
+  <div class="brand-sub">LANDING PAGE SPECIALIST</div>
+</body>
+</html>

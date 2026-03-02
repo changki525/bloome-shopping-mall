@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@300;400;500;600;700;800;900&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 900px; height: 800px; font-family: 'Noto Sans KR', 'Inter', sans-serif; overflow: hidden; position: relative; background: #0F1B2D; }
+  .top-line { position: absolute; left: 60px; top: 60px; width: 60px; height: 4px; background: #3B82F6; border-radius: 2px; }
+  .label { position: absolute; left: 60px; top: 85px; font-family: 'Inter'; font-size: 12px; font-weight: 600; color: #60A5FA; letter-spacing: 3px; }
+  .title { position: absolute; left: 60px; top: 120px; font-size: 36px; font-weight: 800; color: #FFFFFF; letter-spacing: -1px; }
+  .divider { position: absolute; left: 60px; top: 190px; width: 780px; height: 1px; background: rgba(255,255,255,0.08); }
+  .row { position: absolute; left: 60px; display: flex; gap: 14px; }
+  .r1 { top: 230px; } .r2 { top: 290px; } .r3 { top: 350px; }
+  .bottom-img { position: absolute; left: 60px; top: 430px; width: 780px; height: 300px; border-radius: 12px; overflow: hidden; }
+  .bottom-img img { width: 100%; height: 100%; object-fit: cover; }
+  .tag-blue { padding: 12px 22px; border-radius: 8px; background: rgba(59,130,246,0.1); border: 1px solid rgba(59,130,246,0.2); font-family: 'Inter'; font-size: 14px; font-weight: 600; color: #60A5FA; }
+  .tag-gray { padding: 12px 22px; border-radius: 8px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); font-family: 'Inter'; font-size: 14px; font-weight: 600; color: rgba(255,255,255,0.5); }
+</style>
+</head>
+<body>
+  <div class="top-line"></div>
+  <div class="label">TECH STACK</div>
+  <div class="title">사용 기술</div>
+  <div class="divider"></div>
+  <div class="row r1">
+    <span class="tag-blue">Next.js 14</span>
+    <span class="tag-blue">React 19</span>
+    <span class="tag-blue">TypeScript</span>
+  </div>
+  <div class="row r2">
+    <span class="tag-gray">Tailwind CSS 4</span>
+    <span class="tag-gray">Framer Motion</span>
+    <span class="tag-gray">GSAP</span>
+  </div>
+  <div class="row r3">
+    <span class="tag-gray">Vercel</span>
+    <span class="tag-gray">Google Analytics</span>
+    <span class="tag-gray">SEO</span>
+  </div>
+  <div class="bottom-img"><img src="images/generated-1772357877507.png" alt="code editor"></div>
+</body>
+</html>

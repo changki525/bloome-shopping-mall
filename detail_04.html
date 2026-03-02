@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@300;400;500;600;700;800;900&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 900px; height: 1100px; font-family: 'Noto Sans KR', 'Inter', sans-serif; overflow: hidden; position: relative; background: #0F1B2D; }
+  .top-line { position: absolute; left: 60px; top: 60px; width: 60px; height: 4px; background: #3B82F6; border-radius: 2px; }
+  .label { position: absolute; left: 60px; top: 85px; font-family: 'Inter'; font-size: 12px; font-weight: 600; color: #60A5FA; letter-spacing: 3px; }
+  .title { position: absolute; left: 60px; top: 120px; font-size: 36px; font-weight: 800; color: #FFFFFF; letter-spacing: -1px; }
+  .divider { position: absolute; left: 60px; top: 190px; width: 780px; height: 1px; background: rgba(255,255,255,0.08); }
+  .step { position: absolute; left: 60px; width: 780px; border-radius: 16px; background: rgba(59,130,246,0.06); border: 1px solid rgba(59,130,246,0.12); padding: 30px; display: flex; flex-direction: column; gap: 10px; }
+  .step-num { font-family: 'Inter'; font-size: 13px; font-weight: 700; color: #3B82F6; letter-spacing: 2px; }
+  .step-title { font-size: 20px; font-weight: 700; color: #FFFFFF; }
+  .step-desc { font-size: 14px; color: rgba(255,255,255,0.45); line-height: 1.6; }
+  .s1 { top: 220px; } .s2 { top: 400px; } .s3 { top: 580px; } .s4 { top: 760px; }
+  .bottom-img { position: absolute; left: 60px; top: 920px; width: 780px; height: 120px; border-radius: 12px; overflow: hidden; }
+  .bottom-img img { width: 100%; height: 100%; object-fit: cover; }
+</style>
+</head>
+<body>
+  <div class="top-line"></div>
+  <div class="label">PROCESS</div>
+  <div class="title">작업 프로세스</div>
+  <div class="divider"></div>
+  <div class="step s1">
+    <div class="step-num">STEP 1</div>
+    <div class="step-title">상담 및 기획 (1~2일)</div>
+    <div class="step-desc">서비스·타겟·목표 파악, 레퍼런스 수집, 섹션 구성안 논의</div>
+  </div>
+  <div class="step s2">
+    <div class="step-num">STEP 2</div>
+    <div class="step-title">디자인 시안 (3~5일)</div>
+    <div class="step-desc">와이어프레임 → 디자인 시안 제작 (1회 수정 포함)</div>
+  </div>
+  <div class="step s3">
+    <div class="step-num">STEP 3</div>
+    <div class="step-title">퍼블리싱 및 개발 (5~7일)</div>
+    <div class="step-desc">반응형 코딩, 애니메이션, 폼 연동, 기본 SEO 설정</div>
+  </div>
+  <div class="step s4">
+    <div class="step-num">STEP 4</div>
+    <div class="step-title">테스트 및 배포 (1~2일)</div>
+    <div class="step-desc">크로스 브라우저 테스트, 모바일 점검, 도메인 연결 및 배포</div>
+  </div>
+  <div class="bottom-img"><img src="https://images.unsplash.com/photo-1638029202288-451a89e0d55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1080&q=80" alt="developer workspace"></div>
+</body>
+</html>
