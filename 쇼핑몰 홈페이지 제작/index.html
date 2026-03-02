@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLOOMÉ - 여성 데일리 패션 쇼핑몰</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Pretendard', -apple-system, sans-serif; background: #fff; color: #222; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+    a { text-decoration: none; color: inherit; cursor: pointer; transition: all 0.25s; }
+    img { display: block; }
+    button { border: none; cursor: pointer; font-family: inherit; }
+    ul { list-style: none; }
+
+    :root {
+      --black: #222;
+      --accent: #c8956c;
+      --accent-light: #f5ebe3;
+      --pink: #e8878c;
+      --red: #e24c4c;
+      --cream: #faf7f4;
+      --bg-warm: #f8f4f0;
+      --text-sub: #888;
+      --text-light: #aaa;
+      --border: #eee;
+      --px: 0 auto;
+      --max-w: 1200px;
+    }
+
+    .container { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+
+    /* ============ TOP BANNER ============ */
+    .top-banner {
+      background: linear-gradient(90deg, #3d2b1f 0%, #5a3d2b 100%);
+      color: #fff; text-align: center; padding: 10px 20px;
+      font-size: 13px; font-weight: 400; letter-spacing: -0.2px;
+      position: relative;
+    }
+    .top-banner em { font-style: normal; color: #ffd89e; font-weight: 600; }
+    .top-banner-close {
+      position: absolute; right: 24px; top: 50%; transform: translateY(-50%);
+      background: none; color: rgba(255,255,255,0.4); font-size: 18px;
+    }
+
+    /* ============ HEADER ============ */
+    .header { background: #fff; border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
+    .header-util {
+      display: flex; justify-content: flex-end; gap: 16px;
+      padding: 6px 0; font-size: 11px; color: #999;
+    }
+    .header-util a:hover { color: var(--black); }
+    .header-main {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 16px 0;
+    }
+    .logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 30px; font-weight: 700; letter-spacing: 2px; color: var(--black);
+    }
+    .logo sup { font-size: 10px; color: var(--accent); vertical-align: super; }
+    .header-search {
+      display: flex; align-items: center; gap: 8px;
+      width: 380px; height: 42px; padding: 0 16px;
+      border: 2px solid var(--black); border-radius: 100px;
+    }
+    .header-search input {
+      flex: 1; border: none; outline: none; font-family: inherit;
+      font-size: 13px; background: transparent; color: var(--black);
+    }
+    .header-search input::placeholder { color: #bbb; }
+    .header-search svg { width: 18px; height: 18px; color: var(--black); cursor: pointer; }
+    .header-icons { display: flex; gap: 20px; align-items: center; }
+    .header-icons a { position: relative; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+    .header-icons svg { width: 22px; height: 22px; color: #444; }
+    .header-icons a:hover svg { color: var(--accent); }
+    .header-icons .icon-label { font-size: 10px; color: #999; }
+    .cart-count {
+      position: absolute; top: -4px; right: -6px;
+      background: var(--red); color: #fff; font-size: 9px; font-weight: 700;
+      width: 16px; height: 16px; border-radius: 50%;
+      display: flex; justify-content: center; align-items: center;
+    }
+
+    /* Navigation */
+    .gnb { border-bottom: 1px solid var(--border); background: #fff; }
+    .gnb-inner {
+      display: flex; justify-content: center; gap: 0;
+    }
+    .gnb a {
+      padding: 14px 24px; font-size: 14px; font-weight: 500; color: #555;
+      position: relative; letter-spacing: -0.3px;
+    }
+    .gnb a::after {
+      content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%);
+      width: 0; height: 2px; background: var(--black); transition: width 0.3s;
+    }
+    .gnb a:hover { color: var(--black); }
+    .gnb a:hover::after { width: 60%; }
+    .gnb a.active { color: var(--black); font-weight: 700; }
+    .gnb a.active::after { width: 60%; }
+    .gnb a.sale-link { color: var(--red); font-weight: 700; }
+
+    /* ============ HERO SLIDER ============ */
+    .hero { position: relative; overflow: hidden; }
+    .hero-slider { display: flex; transition: transform 0.7s cubic-bezier(0.4,0,0.2,1); }
+    .hero-slide {
+      min-width: 100%; position: relative;
+    }
+    .hero-slide img { width: 100%; height: 560px; object-fit: cover; }
+    .hero-slide-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(90deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.1) 50%, transparent 100%);
+    }
+    .hero-slide-content {
+      position: absolute; top: 50%; left: 0; transform: translateY(-50%);
+      padding-left: max(calc((100vw - var(--max-w)) / 2 + 24px), 48px);
+      display: flex; flex-direction: column; gap: 16px; max-width: 520px;
+    }
+    .hero-tag-pill {
+      display: inline-flex; padding: 5px 14px; border-radius: 100px;
+      background: rgba(255,255,255,0.15); backdrop-filter: blur(4px);
+      border: 1px solid rgba(255,255,255,0.25);
+      font-size: 11px; font-weight: 500; letter-spacing: 1.5px; color: #fff;
+      width: fit-content;
+    }
+    .hero-h { font-size: 44px; font-weight: 700; line-height: 1.25; color: #fff; letter-spacing: -1px; }
+    .hero-p { font-size: 15px; color: rgba(255,255,255,0.8); line-height: 1.7; font-weight: 300; }
+    .hero-btns { display: flex; gap: 10px; margin-top: 4px; }
+    .btn-fill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 13px 32px; background: #fff; color: var(--black);
+      font-size: 14px; font-weight: 600; border-radius: 100px;
+      letter-spacing: -0.3px;
+    }
+    .btn-fill:hover { background: var(--accent); color: #fff; }
+    .btn-fill svg { width: 16px; height: 16px; }
+    .btn-ghost {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 13px 28px; background: transparent; color: #fff;
+      border: 1px solid rgba(255,255,255,0.4); border-radius: 100px;
+      font-size: 14px; font-weight: 500;
+    }
+    .btn-ghost:hover { background: rgba(255,255,255,0.1); border-color: #fff; }
+
+    .hero-nav {
+      position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%);
+      display: flex; gap: 8px; z-index: 3;
+    }
+    .hero-nav-dot {
+      width: 10px; height: 10px; border-radius: 50%;
+      background: rgba(255,255,255,0.35); cursor: pointer; transition: all 0.3s;
+    }
+    .hero-nav-dot.active { background: #fff; transform: scale(1.2); }
+    .hero-arr {
+      position: absolute; top: 50%; transform: translateY(-50%); z-index: 3;
+      width: 48px; height: 48px; background: rgba(255,255,255,0.8);
+      border-radius: 50%; display: flex; justify-content: center; align-items: center;
+      cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.1); opacity: 0;
+      transition: opacity 0.3s;
+    }
+    .hero:hover .hero-arr { opacity: 1; }
+    .hero-arr svg { width: 20px; height: 20px; color: #333; }
+    .hero-arr.left { left: 20px; }
+    .hero-arr.right { right: 20px; }
+    .hero-arr:hover { background: #fff; }
+
+    /* ============ PROMO STRIP ============ */
+    .promo-strip {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      border-bottom: 1px solid var(--border);
+    }
+    .promo-item {
+      display: flex; align-items: center; justify-content: center; gap: 12px;
+      padding: 20px; border-right: 1px solid var(--border);
+    }
+    .promo-item:last-child { border-right: none; }
+    .promo-item svg { width: 20px; height: 20px; color: var(--accent); }
+    .promo-item span { font-size: 13px; font-weight: 500; color: #555; letter-spacing: -0.3px; }
+
+    /* ============ CATEGORY ICONS ============ */
+    .cate-section { padding: 48px 0; }
+    .cate-grid {
+      display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;
+    }
+    .cate-item {
+      display: flex; flex-direction: column; align-items: center; gap: 10px;
+      width: 90px; cursor: pointer;
+    }
+    .cate-item:hover .cate-circle { background: var(--accent-light); border-color: var(--accent); }
+    .cate-circle {
+      width: 64px; height: 64px; border-radius: 50%;
+      background: #f7f4f1; border: 1px solid #ece7e2;
+      display: flex; justify-content: center; align-items: center;
+      transition: all 0.25s;
+    }
+    .cate-circle svg { width: 24px; height: 24px; color: #7a6b5d; }
+    .cate-item:hover .cate-circle svg { color: var(--accent); }
+    .cate-item span { font-size: 12px; font-weight: 500; color: #555; letter-spacing: -0.3px; }
+    .cate-item.hot span { color: var(--red); font-weight: 600; }
+    .cate-item.hot .cate-circle { background: #fff0f0; border-color: #ffd4d4; }
+    .cate-item.hot .cate-circle svg { color: var(--red); }
+
+    /* ============ SECTION COMMON ============ */
+    .sec { padding: 56px 0; }
+    .sec-head {
+      display: flex; justify-content: space-between; align-items: flex-end;
+      margin-bottom: 28px; padding-bottom: 16px;
+      border-bottom: 2px solid var(--black);
+    }
+    .sec-head-left { display: flex; flex-direction: column; gap: 4px; }
+    .sec-label { font-size: 11px; font-weight: 600; letter-spacing: 2px; color: var(--accent); }
+    .sec-title { font-size: 22px; font-weight: 700; color: var(--black); letter-spacing: -0.5px; }
+    .sec-sub { font-size: 13px; color: #999; font-weight: 400; margin-top: 2px; }
+    .sec-more {
+      display: flex; align-items: center; gap: 4px;
+      font-size: 13px; color: #888; font-weight: 400;
+    }
+    .sec-more svg { width: 14px; height: 14px; }
+    .sec-more:hover { color: var(--black); }
+
+    /* ============ PRODUCT CARD ============ */
+    .prod-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .prod-card { cursor: pointer; }
+    .prod-card:hover .prod-thumb img { transform: scale(1.04); }
+    .prod-thumb {
+      position: relative; width: 100%; aspect-ratio: 3/4;
+      border-radius: 8px; overflow: hidden; background: #f5f2ef;
+    }
+    .prod-thumb img {
+      width: 100%; height: 100%; object-fit: cover;
+      transition: transform 0.4s;
+    }
+    /* Badges */
+    .prod-badges { position: absolute; top: 10px; left: 10px; display: flex; flex-wrap: wrap; gap: 4px; z-index: 2; }
+    .pbadge {
+      padding: 3px 8px; border-radius: 3px;
+      font-size: 10px; font-weight: 700; letter-spacing: -0.2px;
+    }
+    .pbadge-new { background: var(--black); color: #fff; }
+    .pbadge-best { background: var(--accent); color: #fff; }
+    .pbadge-sale { background: var(--red); color: #fff; }
+    .pbadge-today { background: #3182f6; color: #fff; }
+    .pbadge-self { background: #8b5cf6; color: #fff; }
+    .pbadge-md { background: #f59e0b; color: #fff; }
+    /* Wishlist */
+    .prod-wish {
+      position: absolute; top: 10px; right: 10px; z-index: 2;
+      width: 32px; height: 32px; background: rgba(255,255,255,0.85);
+      border-radius: 50%; display: flex; justify-content: center; align-items: center;
+      opacity: 0; transition: all 0.25s;
+    }
+    .prod-card:hover .prod-wish { opacity: 1; }
+    .prod-wish svg { width: 16px; height: 16px; color: #bbb; }
+    .prod-wish:hover svg { color: var(--red); fill: var(--red); }
+    /* Quick Add */
+    .prod-quick {
+      position: absolute; bottom: 0; left: 0; right: 0;
+      padding: 10px; background: rgba(34,34,34,0.85);
+      text-align: center; color: #fff; font-size: 12px; font-weight: 500;
+      letter-spacing: 0.5px; opacity: 0; transform: translateY(4px);
+      transition: all 0.25s; backdrop-filter: blur(2px);
+    }
+    .prod-card:hover .prod-quick { opacity: 1; transform: translateY(0); }
+    /* Info */
+    .prod-info { padding: 12px 2px 0; display: flex; flex-direction: column; gap: 6px; }
+    .prod-brand { font-size: 11px; color: #aaa; font-weight: 400; }
+    .prod-name { font-size: 14px; font-weight: 500; color: var(--black); line-height: 1.45; letter-spacing: -0.3px; }
+    .prod-price { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+    .prod-dc { font-size: 16px; font-weight: 800; color: var(--red); }
+    .prod-now { font-size: 16px; font-weight: 700; color: var(--black); }
+    .prod-orig { font-size: 13px; color: #ccc; text-decoration: line-through; }
+    .prod-meta { display: flex; align-items: center; gap: 8px; }
+    .prod-rating { display: flex; align-items: center; gap: 3px; font-size: 11px; color: #999; }
+    .prod-rating svg { width: 12px; height: 12px; color: #f5b731; fill: #f5b731; }
+    .prod-colors { display: flex; gap: 3px; }
+    .prod-color-dot { width: 10px; height: 10px; border-radius: 50%; border: 1px solid #e0e0e0; }
+    .prod-ship { font-size: 11px; color: #3182f6; font-weight: 500; margin-top: 2px; }
+
+    /* ============ BANNER FULL ============ */
+    .banner-full {
+      position: relative; height: 320px; overflow: hidden;
+      display: flex; align-items: center; justify-content: center;
+      text-align: center;
+    }
+    .banner-full img {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+    }
+    .banner-full::after {
+      content: ''; position: absolute; inset: 0;
+      background: rgba(0,0,0,0.45);
+    }
+    .banner-full-content {
+      position: relative; z-index: 2;
+      display: flex; flex-direction: column; align-items: center; gap: 12px;
+    }
+    .banner-full-label {
+      padding: 4px 14px; background: var(--accent);
+      font-size: 11px; font-weight: 700; color: #fff; letter-spacing: 1px;
+      border-radius: 100px;
+    }
+    .banner-full h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 40px; font-weight: 600; color: #fff; letter-spacing: 1px;
+    }
+    .banner-full p { font-size: 15px; color: rgba(255,255,255,0.75); font-weight: 300; }
+
+    /* ============ DUAL PROMO ============ */
+    .dual-promo { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding: 48px 0; }
+    .dp-card {
+      position: relative; height: 380px; border-radius: 12px;
+      overflow: hidden; cursor: pointer;
+    }
+    .dp-card img {
+      width: 100%; height: 100%; object-fit: cover;
+      transition: transform 0.5s;
+    }
+    .dp-card:hover img { transform: scale(1.05); }
+    .dp-card::after {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.55) 0%, transparent 55%);
+      border-radius: 12px;
+    }
+    .dp-text {
+      position: absolute; bottom: 32px; left: 32px; z-index: 2;
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .dp-label { font-size: 11px; font-weight: 600; letter-spacing: 2px; color: var(--gold-light, #f0d4a8); }
+    .dp-title { font-size: 26px; font-weight: 700; color: #fff; line-height: 1.3; letter-spacing: -0.5px; }
+    .dp-link {
+      display: inline-flex; align-items: center; gap: 4px;
+      font-size: 13px; color: rgba(255,255,255,0.8); font-weight: 400;
+      border-bottom: 1px solid rgba(255,255,255,0.4); width: fit-content;
+      padding-bottom: 1px;
+    }
+    .dp-link svg { width: 14px; height: 14px; }
+    .dp-link:hover { color: #fff; border-color: #fff; }
+
+    /* ============ LOOKBOOK ============ */
+    .lookbook-sec { background: #1a1a1a; padding: 64px 0; }
+    .lookbook-sec .sec-head { border-bottom-color: #333; }
+    .lookbook-sec .sec-label { color: var(--accent); }
+    .lookbook-sec .sec-title { color: #fff; }
+    .lookbook-sec .sec-sub { color: #666; }
+    .lookbook-sec .sec-more { color: #666; }
+    .lookbook-sec .sec-more:hover { color: var(--accent); }
+    .lookbook-grid {
+      display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 12px;
+      height: 460px;
+    }
+    .lb-card {
+      position: relative; overflow: hidden; border-radius: 6px; cursor: pointer;
+    }
+    .lb-card img {
+      width: 100%; height: 100%; object-fit: cover;
+      transition: transform 0.5s;
+    }
+    .lb-card:hover img { transform: scale(1.06); }
+    .lb-card::after {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.5) 0%, transparent 50%);
+      opacity: 0; transition: opacity 0.3s; border-radius: 6px;
+    }
+    .lb-card:hover::after { opacity: 1; }
+    .lb-info {
+      position: absolute; bottom: 20px; left: 20px; z-index: 2;
+      color: #fff; opacity: 0; transform: translateY(8px);
+      transition: all 0.3s;
+    }
+    .lb-card:hover .lb-info { opacity: 1; transform: translateY(0); }
+    .lb-info h4 { font-size: 15px; font-weight: 600; }
+    .lb-info p { font-size: 12px; color: rgba(255,255,255,0.6); margin-top: 3px; }
+    .lb-col { display: flex; flex-direction: column; gap: 12px; }
+    .lb-col .lb-card { flex: 1; }
+
+    /* ============ REVIEWS ============ */
+    .review-sec { background: var(--cream); }
+    .review-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .review-card {
+      background: #fff; border-radius: 10px; padding: 28px;
+      display: flex; flex-direction: column; gap: 14px;
+      border: 1px solid var(--border);
+    }
+    .review-stars { display: flex; gap: 2px; }
+    .review-stars svg { width: 14px; height: 14px; color: #f5b731; fill: #f5b731; }
+    .review-text {
+      font-size: 14px; line-height: 1.75; color: #555; font-weight: 400;
+      flex: 1;
+    }
+    .review-author { display: flex; align-items: center; gap: 10px; margin-top: auto; }
+    .review-avatar {
+      width: 36px; height: 36px; border-radius: 50%; overflow: hidden;
+      background: var(--warm-gray);
+    }
+    .review-avatar img { width: 100%; height: 100%; object-fit: cover; }
+    .review-name { font-size: 13px; font-weight: 600; color: var(--black); }
+    .review-detail { font-size: 11px; color: #bbb; }
+
+    /* ============ NEWSLETTER ============ */
+    .newsletter-sec {
+      background: var(--accent); padding: 48px 0; text-align: center;
+    }
+    .newsletter-sec h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px; font-weight: 600; color: #fff; margin-bottom: 8px;
+    }
+    .newsletter-sec p { font-size: 14px; color: rgba(255,255,255,0.8); font-weight: 300; margin-bottom: 24px; }
+    .nl-form { display: flex; justify-content: center; gap: 0; }
+    .nl-form input {
+      width: 340px; height: 48px; padding: 0 20px;
+      border: none; border-radius: 100px 0 0 100px;
+      font-family: inherit; font-size: 13px; outline: none;
+    }
+    .nl-form input::placeholder { color: #bbb; }
+    .nl-form button {
+      height: 48px; padding: 0 28px;
+      background: var(--black); color: #fff;
+      border-radius: 0 100px 100px 0;
+      font-size: 13px; font-weight: 600;
+    }
+    .nl-form button:hover { background: #111; }
+
+    /* ============ INSTAGRAM ============ */
+    .insta-sec { padding: 56px 0; text-align: center; }
+    .insta-sec h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 26px; font-weight: 600; color: var(--black); margin-bottom: 6px;
+    }
+    .insta-sec > p { font-size: 13px; color: #aaa; margin-bottom: 28px; }
+    .insta-grid {
+      display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px;
+    }
+    .insta-item {
+      aspect-ratio: 1; overflow: hidden; cursor: pointer;
+      position: relative; border-radius: 6px;
+    }
+    .insta-item img {
+      width: 100%; height: 100%; object-fit: cover;
+      transition: transform 0.4s;
+    }
+    .insta-item:hover img { transform: scale(1.08); }
+    .insta-item::after {
+      content: ''; position: absolute; inset: 0;
+      background: rgba(0,0,0,0.25); opacity: 0;
+      transition: opacity 0.3s; border-radius: 6px;
+    }
+    .insta-item:hover::after { opacity: 1; }
+    .insta-ico {
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+      z-index: 2; opacity: 0; transition: opacity 0.3s;
+    }
+    .insta-item:hover .insta-ico { opacity: 1; }
+    .insta-ico svg { width: 24px; height: 24px; color: #fff; }
+
+    /* ============ FOOTER ============ */
+    .footer { background: #1c1c1c; color: #fff; }
+    .footer-top {
+      display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 48px; padding: 52px 0;
+    }
+    .footer-brand { display: flex; flex-direction: column; gap: 14px; }
+    .footer-brand .flogo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px; font-weight: 700; letter-spacing: 2px;
+    }
+    .footer-brand .flogo sup { font-size: 8px; color: var(--accent); }
+    .footer-brand p { font-size: 13px; line-height: 1.7; color: rgba(255,255,255,0.35); font-weight: 300; }
+    .footer-social { display: flex; gap: 10px; }
+    .footer-social a {
+      width: 34px; height: 34px; border-radius: 50%;
+      border: 1px solid rgba(255,255,255,0.12);
+      display: flex; justify-content: center; align-items: center;
+    }
+    .footer-social a:hover { border-color: var(--accent); background: rgba(200,149,108,0.1); }
+    .footer-social svg { width: 14px; height: 14px; color: rgba(255,255,255,0.4); }
+    .footer-social a:hover svg { color: var(--accent); }
+    .fcol { display: flex; flex-direction: column; gap: 12px; }
+    .fcol h5 { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; color: rgba(255,255,255,0.7); margin-bottom: 4px; }
+    .fcol a { font-size: 13px; color: rgba(255,255,255,0.35); font-weight: 300; }
+    .fcol a:hover { color: var(--accent); }
+    .footer-divider { height: 1px; background: rgba(255,255,255,0.06); }
+    .footer-bottom {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 0;
+    }
+    .fb-left { display: flex; align-items: center; gap: 20px; }
+    .fb-cs { font-size: 12px; color: rgba(255,255,255,0.5); font-weight: 600; }
+    .fb-phone { font-size: 15px; font-weight: 700; color: var(--accent); }
+    .fb-time { font-size: 11px; color: rgba(255,255,255,0.25); }
+    .fb-copy { font-size: 11px; color: rgba(255,255,255,0.2); }
+
+    /* ============ SCROLL TOP ============ */
+    .scroll-top-btn {
+      position: fixed; bottom: 28px; right: 28px;
+      width: 44px; height: 44px; border-radius: 50%;
+      background: var(--black); color: #fff;
+      display: flex; justify-content: center; align-items: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      opacity: 0; transition: all 0.3s; z-index: 50; cursor: pointer;
+    }
+    .scroll-top-btn.show { opacity: 1; }
+    .scroll-top-btn:hover { background: var(--accent); transform: translateY(-2px); }
+    .scroll-top-btn svg { width: 20px; height: 20px; }
+
+    /* ============ RESPONSIVE ============ */
+    @media (max-width: 1024px) {
+      .container { padding: 0 20px; }
+      .hero-slide img { height: 440px; }
+      .hero-h { font-size: 34px; }
+      .prod-grid { grid-template-columns: repeat(3, 1fr); }
+      .lookbook-grid { height: 360px; }
+      .footer-top { grid-template-columns: 1fr 1fr; gap: 32px; }
+      .dual-promo .dp-card { height: 300px; }
+    }
+    @media (max-width: 768px) {
+      .header-search { width: 180px; height: 38px; }
+      .header-icons .icon-label { display: none; }
+      .gnb-inner { overflow-x: auto; justify-content: flex-start; scrollbar-width: none; }
+      .gnb-inner::-webkit-scrollbar { display: none; }
+      .gnb a { white-space: nowrap; padding: 12px 16px; font-size: 13px; }
+      .hero-slide img { height: 360px; }
+      .hero-h { font-size: 28px; }
+      .hero-p { font-size: 13px; }
+      .hero-btns { flex-direction: column; }
+      .hero-arr { display: none; }
+      .promo-strip { grid-template-columns: repeat(2, 1fr); }
+      .promo-item:nth-child(2) { border-right: none; }
+      .cate-grid { overflow-x: auto; justify-content: flex-start; flex-wrap: nowrap; padding-bottom: 8px; }
+      .sec { padding: 40px 0; }
+      .prod-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .prod-name { font-size: 13px; }
+      .prod-now { font-size: 14px; }
+      .prod-dc { font-size: 14px; }
+      .banner-full { height: 240px; }
+      .banner-full h2 { font-size: 28px; }
+      .dual-promo { grid-template-columns: 1fr; gap: 12px; }
+      .dual-promo .dp-card { height: 260px; }
+      .lookbook-grid { grid-template-columns: 1fr; height: auto; }
+      .lb-card { height: 220px; }
+      .lb-col { flex-direction: row; }
+      .lb-col .lb-card { height: 180px; }
+      .review-grid { grid-template-columns: 1fr; }
+      .nl-form input { width: 200px; }
+      .insta-grid { grid-template-columns: repeat(3, 1fr); }
+      .footer-top { grid-template-columns: 1fr; gap: 28px; }
+      .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+      .fb-left { flex-direction: column; gap: 4px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Banner -->
+  <div class="top-banner">
+    🎁 봄맞이 SPECIAL — 전 상품 <em>10% 할인</em> + 5만원 이상 구매 시 <em>무료배송</em>
+    <button class="top-banner-close" onclick="this.parentElement.style.display='none'">&times;</button>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header-util">
+        <a href="#">로그인</a>
+        <a href="#">회원가입</a>
+        <a href="#">주문조회</a>
+        <a href="#">고객센터</a>
+      </div>
+      <div class="header-main">
+        <a class="logo" href="#">BLOOMÉ<sup>®</sup></a>
+        <div class="header-search">
+          <input type="text" placeholder="검색어를 입력하세요">
+          <i data-lucide="search"></i>
+        </div>
+        <div class="header-icons">
+          <a href="#"><i data-lucide="user"></i><span class="icon-label">마이</span></a>
+          <a href="#"><i data-lucide="heart"></i><span class="icon-label">위시</span></a>
+          <a href="#"><i data-lucide="shopping-bag"></i><span class="cart-count">3</span><span class="icon-label">장바구니</span></a>
+        </div>
+      </div>
+    </div>
+    <nav class="gnb">
+      <div class="gnb-inner">
+        <a class="active" href="#">NEW</a>
+        <a href="#">BEST</a>
+        <a href="#">아우터</a>
+        <a href="#">상의</a>
+        <a href="#">원피스</a>
+        <a href="#">스커트</a>
+        <a href="#">팬츠</a>
+        <a href="#">홈웨어</a>
+        <a href="#">BAG&ACC</a>
+        <a href="#">세트룩</a>
+        <a class="sale-link" href="#">SALE 🔥</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Slider -->
+  <section class="hero">
+    <div class="hero-slider" id="heroSlider">
+      <div class="hero-slide">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1920&q=80" alt="Spring Collection">
+        <div class="hero-slide-overlay"></div>
+        <div class="hero-slide-content">
+          <div class="hero-tag-pill">SPRING / SUMMER 2026</div>
+          <h1 class="hero-h">설레는 봄,<br>나만의 스타일링</h1>
+          <p class="hero-p">따뜻한 봄바람과 함께 찾아온 신상 컬렉션<br>지금 전 상품 10% 할인 중이에요 💛</p>
+          <div class="hero-btns">
+            <a class="btn-fill" href="#">쇼핑하기 <i data-lucide="arrow-right"></i></a>
+            <a class="btn-ghost" href="#">룩북 보기</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide">
+        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1920&q=80" alt="Daily Essential">
+        <div class="hero-slide-overlay"></div>
+        <div class="hero-slide-content">
+          <div class="hero-tag-pill">DAILY ESSENTIAL</div>
+          <h1 class="hero-h">매일이 특별한<br>데일리 에센셜</h1>
+          <p class="hero-p">하루를 빛나게 해줄 베이직 아이템부터<br>트렌디한 포인트 아이템까지 ✨</p>
+          <div class="hero-btns">
+            <a class="btn-fill" href="#">신상품 보기 <i data-lucide="arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1920&q=80" alt="Season Off">
+        <div class="hero-slide-overlay"></div>
+        <div class="hero-slide-content">
+          <div class="hero-tag-pill">SEASON OFF SALE</div>
+          <h1 class="hero-h">시즌오프<br>최대 60% OFF</h1>
+          <p class="hero-p">놓치면 아쉬운 특별 할인가<br>한정 수량으로 만나보세요 🎉</p>
+          <div class="hero-btns">
+            <a class="btn-fill" href="#">세일 보기 <i data-lucide="arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-nav">
+      <div class="hero-nav-dot active" onclick="goSlide(0)"></div>
+      <div class="hero-nav-dot" onclick="goSlide(1)"></div>
+      <div class="hero-nav-dot" onclick="goSlide(2)"></div>
+    </div>
+    <div class="hero-arr left" onclick="prevSlide()"><i data-lucide="chevron-left"></i></div>
+    <div class="hero-arr right" onclick="nextSlide()"><i data-lucide="chevron-right"></i></div>
+  </section>
+
+  <!-- Promo Strip -->
+  <div class="promo-strip">
+    <div class="promo-item"><i data-lucide="truck"></i><span>5만원 이상 무료배송</span></div>
+    <div class="promo-item"><i data-lucide="refresh-cw"></i><span>7일 이내 무료 교환·반품</span></div>
+    <div class="promo-item"><i data-lucide="shield-check"></i><span>100% 정품 보증</span></div>
+    <div class="promo-item"><i data-lucide="gift"></i><span>신규가입 15% 할인쿠폰</span></div>
+  </div>
+
+  <!-- Category Icons -->
+  <section class="cate-section">
+    <div class="container">
+      <div class="cate-grid">
+        <div class="cate-item hot"><div class="cate-circle"><i data-lucide="zap"></i></div><span>신상특가 🔥</span></div>
+        <div class="cate-item hot"><div class="cate-circle"><i data-lucide="flame"></i></div><span>BEST</span></div>
+        <div class="cate-item"><div class="cate-circle"><i data-lucide="cloud"></i></div><span>아우터</span></div>
+        <div class="cate-item"><div class="cate-circle"><i data-lucide="shirt"></i></div><span>상의</span></div>
+        <div class="cate-item"><div class="cate-circle"><i data-lucide="flower-2"></i></div><span>원피스</span></div>
+        <div class="cate-item"><div class="cate-circle"><i data-lucide="scissors"></i></div><span>스커트</span></div>
+        <div class="cate-item"><div class="cate-circle"><i data-lucide="move"></i></div><span>팬츠</span></div>
+        <div class="cate-item"><div class="cate-circle"><i data-lucide="shopping-bag"></i></div><span>BAG</span></div>
+        <div class="cate-item"><div class="cate-circle"><i data-lucide="moon"></i></div><span>홈웨어</span></div>
+        <div class="cate-item"><div class="cate-circle"><i data-lucide="layers"></i></div><span>세트룩</span></div>
+        <div class="cate-item"><div class="cate-circle"><i data-lucide="tag"></i></div><span>SALE</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW ARRIVALS -->
+  <section class="sec" style="background: #fff;">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head-left">
+          <span class="sec-label">NEW IN</span>
+          <h2 class="sec-title">신상품 ✨</h2>
+          <p class="sec-sub">이번 주 새롭게 입고된 신상품을 만나보세요</p>
+        </div>
+        <a class="sec-more" href="#">더보기 <i data-lucide="chevron-right"></i></a>
+      </div>
+      <div class="prod-grid">
+        <!-- Product 1 -->
+        <div class="prod-card">
+          <div class="prod-thumb">
+            <img src="https://images.unsplash.com/photo-1434389677669-e08b4cda3a36?w=600&q=80" alt="오버핏 린넨 블레이저">
+            <div class="prod-badges"><span class="pbadge pbadge-new">NEW</span><span class="pbadge pbadge-self">자체제작</span></div>
+            <div class="prod-wish"><i data-lucide="heart"></i></div>
+            <div class="prod-quick">QUICK VIEW</div>
+          </div>
+          <div class="prod-info">
+            <div class="prod-brand">BLOOMÉ</div>
+            <div class="prod-name">오버핏 린넨 블레이저 (3color)</div>
+            <div class="prod-price">
+              <span class="prod-dc">20%</span>
+              <span class="prod-now">71,200원</span>
+              <span class="prod-orig">89,000원</span>
+            </div>
+            <div class="prod-meta">
+              <div class="prod-rating"><i data-lucide="star"></i> <span>4.9 (127)</span></div>
+            </div>
+            <div class="prod-colors">
+              <div class="prod-color-dot" style="background:#e8ddd0;"></div>
+              <div class="prod-color-dot" style="background:#2c2c2c;"></div>
+              <div class="prod-color-dot" style="background:#8b7355;"></div>
+            </div>
+            <div class="prod-ship">🚀 오늘출발</div>
+          </div>
+        </div>
+        <!-- Product 2 -->
+        <div class="prod-card">
+          <div class="prod-thumb">
+            <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=600&q=80" alt="플로럴 랩 원피스">
+            <div class="prod-badges"><span class="pbadge pbadge-new">NEW</span><span class="pbadge pbadge-md">MD추천</span></div>
+            <div class="prod-wish"><i data-lucide="heart"></i></div>
+            <div class="prod-quick">QUICK VIEW</div>
+          </div>
+          <div class="prod-info">
+            <div class="prod-brand">BLOOMÉ</div>
+            <div class="prod-name">플로럴 랩 원피스 (FREE/55~66)</div>
+            <div class="prod-price">
+              <span class="prod-now">65,000원</span>
+            </div>
+            <div class="prod-meta">
+              <div class="prod-rating"><i data-lucide="star"></i> <span>4.8 (89)</span></div>
+            </div>
+            <div class="prod-colors">
+              <div class="prod-color-dot" style="background:#f5e6d3;"></div>
+              <div class="prod-color-dot" style="background:#d4a5a5;"></div>
+            </div>
+            <div class="prod-ship">🚀 오늘출발</div>
+          </div>
+        </div>
+        <!-- Product 3 -->
+        <div class="prod-card">
+          <div class="prod-thumb">
+            <img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aebd?w=600&q=80" alt="하이웨스트 플리츠 스커트">
+            <div class="prod-badges"><span class="pbadge pbadge-new">NEW</span><span class="pbadge pbadge-sale">SALE</span></div>
+            <div class="prod-wish"><i data-lucide="heart"></i></div>
+            <div class="prod-quick">QUICK VIEW</div>
+          </div>
+          <div class="prod-info">
+            <div class="prod-brand">BLOOMÉ</div>
+            <div class="prod-name">하이웨스트 플리츠 롱스커트 (3color)</div>
+            <div class="prod-price">
+              <span class="prod-dc">30%</span>
+              <span class="prod-now">34,300원</span>
+              <span class="prod-orig">49,000원</span>
+            </div>
+            <div class="prod-meta">
+              <div class="prod-rating"><i data-lucide="star"></i> <span>4.9 (203)</span></div>
+            </div>
+            <div class="prod-colors">
+              <div class="prod-color-dot" style="background:#e8ddd0;"></div>
+              <div class="prod-color-dot" style="background:#c4b8a8;"></div>
+              <div class="prod-color-dot" style="background:#1a1a1a;"></div>
+            </div>
+          </div>
+        </div>
+        <!-- Product 4 -->
+        <div class="prod-card">
+          <div class="prod-thumb">
+            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=600&q=80" alt="소프트 코튼 와이드 팬츠">
+            <div class="prod-badges"><span class="pbadge pbadge-new">NEW</span><span class="pbadge pbadge-today">오늘출발</span></div>
+            <div class="prod-wish"><i data-lucide="heart"></i></div>
+            <div class="prod-quick">QUICK VIEW</div>
+          </div>
+          <div class="prod-info">
+            <div class="prod-brand">BLOOMÉ</div>
+            <div class="prod-name">소프트 코튼 와이드 팬츠 (55~77)</div>
+            <div class="prod-price">
+              <span class="prod-dc">10%</span>
+              <span class="prod-now">40,500원</span>
+              <span class="prod-orig">45,000원</span>
+            </div>
+            <div class="prod-meta">
+              <div class="prod-rating"><i data-lucide="star"></i> <span>4.7 (156)</span></div>
+            </div>
+            <div class="prod-colors">
+              <div class="prod-color-dot" style="background:#f0ebe4;"></div>
+              <div class="prod-color-dot" style="background:#8b7355;"></div>
+            </div>
+            <div class="prod-ship">🚀 오늘출발</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dual Promo Banners -->
+  <section class="container">
+    <div class="dual-promo">
+      <div class="dp-card">
+        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1200&q=80" alt="Spring Dress">
+        <div class="dp-text">
+          <span class="dp-label">SPRING DRESS UP</span>
+          <h3 class="dp-title">봄을 입다,<br>원피스 컬렉션 🌸</h3>
+          <a class="dp-link" href="#">자세히 보기 <i data-lucide="arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="dp-card">
+        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=1200&q=80" alt="Essential Basic">
+        <div class="dp-text">
+          <span class="dp-label">UP TO 40% OFF</span>
+          <h3 class="dp-title">에센셜 베이직,<br>합리적인 가격에 💝</h3>
+          <a class="dp-link" href="#">자세히 보기 <i data-lucide="arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEST Banner -->
+  <div class="banner-full">
+    <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1920&q=80" alt="Weekly Best">
+    <div class="banner-full-content">
+      <span class="banner-full-label">HOT 🔥</span>
+      <h2>WEEKLY BEST</h2>
+      <p>이번 주 가장 사랑받은 아이템</p>
+    </div>
+  </div>
+
+  <!-- BEST ITEMS -->
+  <section class="sec">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head-left">
+          <span class="sec-label">MOST LOVED</span>
+          <h2 class="sec-title">베스트 아이템 ❤️</h2>
+          <p class="sec-sub">고객님들이 가장 많이 선택한 인기 상품</p>
+        </div>
+        <a class="sec-more" href="#">더보기 <i data-lucide="chevron-right"></i></a>
+      </div>
+      <div class="prod-grid">
+        <!-- Best 1 -->
+        <div class="prod-card">
+          <div class="prod-thumb">
+            <img src="https://images.unsplash.com/photo-1548624313-0396c75e4b1a?w=600&q=80" alt="크롭 트위드 자켓">
+            <div class="prod-badges"><span class="pbadge pbadge-best">BEST</span></div>
+            <div class="prod-wish"><i data-lucide="heart"></i></div>
+            <div class="prod-quick">QUICK VIEW</div>
+          </div>
+          <div class="prod-info">
+            <div class="prod-brand">BLOOMÉ</div>
+            <div class="prod-name">크롭 트위드 자켓 (55~66)</div>
+            <div class="prod-price">
+              <span class="prod-dc">22%</span>
+              <span class="prod-now">69,900원</span>
+              <span class="prod-orig">89,900원</span>
+            </div>
+            <div class="prod-meta">
+              <div class="prod-rating"><i data-lucide="star"></i> <span>4.8 (412)</span></div>
+            </div>
+            <div class="prod-ship">🚀 오늘출발</div>
+          </div>
+        </div>
+        <!-- Best 2 -->
+        <div class="prod-card">
+          <div class="prod-thumb">
+            <img src="https://images.unsplash.com/photo-1564257631407-4deb1f99d992?w=600&q=80" alt="실크 새틴 블라우스">
+            <div class="prod-badges"><span class="pbadge pbadge-best">BEST</span><span class="pbadge pbadge-self">자체제작</span></div>
+            <div class="prod-wish"><i data-lucide="heart"></i></div>
+            <div class="prod-quick">QUICK VIEW</div>
+          </div>
+          <div class="prod-info">
+            <div class="prod-brand">BLOOMÉ</div>
+            <div class="prod-name">실크 새틴 블라우스 (4color)</div>
+            <div class="prod-price">
+              <span class="prod-dc">15%</span>
+              <span class="prod-now">44,200원</span>
+              <span class="prod-orig">52,000원</span>
+            </div>
+            <div class="prod-meta">
+              <div class="prod-rating"><i data-lucide="star"></i> <span>4.9 (287)</span></div>
+            </div>
+            <div class="prod-colors">
+              <div class="prod-color-dot" style="background:#fff;"></div>
+              <div class="prod-color-dot" style="background:#e8ddd0;"></div>
+              <div class="prod-color-dot" style="background:#d4a5a5;"></div>
+              <div class="prod-color-dot" style="background:#1a1a1a;"></div>
+            </div>
+          </div>
+        </div>
+        <!-- Best 3 -->
+        <div class="prod-card">
+          <div class="prod-thumb">
+            <img src="https://images.unsplash.com/photo-1577900232427-18219b9166a0?w=600&q=80" alt="A라인 미디 스커트">
+            <div class="prod-badges"><span class="pbadge pbadge-best">BEST</span><span class="pbadge pbadge-sale">SALE</span></div>
+            <div class="prod-wish"><i data-lucide="heart"></i></div>
+            <div class="prod-quick">QUICK VIEW</div>
+          </div>
+          <div class="prod-info">
+            <div class="prod-brand">BLOOMÉ</div>
+            <div class="prod-name">A라인 미디 스커트 (FREE)</div>
+            <div class="prod-price">
+              <span class="prod-dc">25%</span>
+              <span class="prod-now">29,900원</span>
+              <span class="prod-orig">39,900원</span>
+            </div>
+            <div class="prod-meta">
+              <div class="prod-rating"><i data-lucide="star"></i> <span>4.9 (356)</span></div>
+            </div>
+          </div>
+        </div>
+        <!-- Best 4 -->
+        <div class="prod-card">
+          <div class="prod-thumb">
+            <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80" alt="오버사이즈 트렌치코트">
+            <div class="prod-badges"><span class="pbadge pbadge-best">BEST</span><span class="pbadge pbadge-md">MD추천</span></div>
+            <div class="prod-wish"><i data-lucide="heart"></i></div>
+            <div class="prod-quick">QUICK VIEW</div>
+          </div>
+          <div class="prod-info">
+            <div class="prod-brand">BLOOMÉ</div>
+            <div class="prod-name">오버사이즈 트렌치코트 (55~77)</div>
+            <div class="prod-price">
+              <span class="prod-dc">10%</span>
+              <span class="prod-now">116,100원</span>
+              <span class="prod-orig">129,000원</span>
+            </div>
+            <div class="prod-meta">
+              <div class="prod-rating"><i data-lucide="star"></i> <span>4.8 (198)</span></div>
+            </div>
+            <div class="prod-colors">
+              <div class="prod-color-dot" style="background:#e8ddd0;"></div>
+              <div class="prod-color-dot" style="background:#2c2c2c;"></div>
+            </div>
+            <div class="prod-ship">🚀 오늘출발</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lookbook -->
+  <section class="lookbook-sec">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head-left">
+          <span class="sec-label">STYLING</span>
+          <h2 class="sec-title">Spring Lookbook 🌿</h2>
+          <p class="sec-sub">이번 시즌 추천 코디를 확인해보세요</p>
+        </div>
+        <a class="sec-more" href="#">전체 보기 <i data-lucide="chevron-right"></i></a>
+      </div>
+      <div class="lookbook-grid">
+        <div class="lb-card">
+          <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=800&q=80" alt="Romantic Floral">
+          <div class="lb-info"><h4>Romantic Floral</h4><p>4 items · 봄 데이트 룩</p></div>
+        </div>
+        <div class="lb-col">
+          <div class="lb-card">
+            <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=800&q=80" alt="Minimal Chic">
+            <div class="lb-info"><h4>Minimal Chic</h4><p>3 items · 오피스 룩</p></div>
+          </div>
+          <div class="lb-card">
+            <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=800&q=80" alt="Casual Weekend">
+            <div class="lb-info"><h4>Casual Weekend</h4><p>5 items · 주말 나들이</p></div>
+          </div>
+        </div>
+        <div class="lb-col">
+          <div class="lb-card">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=800&q=80" alt="Evening Glam">
+            <div class="lb-info"><h4>Evening Glam</h4><p>3 items · 특별한 날</p></div>
+          </div>
+          <div class="lb-card">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80" alt="Street Edge">
+            <div class="lb-info"><h4>Street Edge</h4><p>4 items · 데일리 캐주얼</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="sec review-sec">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-head-left">
+          <span class="sec-label">REAL REVIEW</span>
+          <h2 class="sec-title">고객 후기 💬</h2>
+          <p class="sec-sub">블루메를 사랑해주시는 분들의 솔직한 후기</p>
+        </div>
+        <a class="sec-more" href="#">전체 후기 <i data-lucide="chevron-right"></i></a>
+      </div>
+      <div class="review-grid">
+        <div class="review-card">
+          <div class="review-stars">
+            <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+          </div>
+          <p class="review-text">"린넨 블레이저 정말 가볍고 핏이 예뻐요! 봄에 어디든 입고 다니기 좋아요. 색감도 사진이랑 똑같고 퀄리티가 가격 대비 너무 좋습니다 🥰"</p>
+          <div class="review-author">
+            <div class="review-avatar"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt=""></div>
+            <div>
+              <div class="review-name">김지연 님</div>
+              <div class="review-detail">오버핏 린넨 블레이저 · 2026.02.28</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">
+            <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+          </div>
+          <p class="review-text">"원피스 실물이 더 예뻐요! 출근할 때도, 주말에도 입기 좋아서 색상별로 다 사고 싶네요. 배송도 빠르고 포장도 너무 정성스러워요 💌"</p>
+          <div class="review-author">
+            <div class="review-avatar"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt=""></div>
+            <div>
+              <div class="review-name">박서현 님</div>
+              <div class="review-detail">플로럴 랩 원피스 · 2026.02.25</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">
+            <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+          </div>
+          <p class="review-text">"와이드 팬츠 핏이 정말 깔끔해요. 다리가 길어보이는 하이웨스트라 키 작은 저도 잘 어울려요. 소재도 부드럽고 구김도 잘 안가요! 👍"</p>
+          <div class="review-author">
+            <div class="review-avatar"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80" alt=""></div>
+            <div>
+              <div class="review-name">이수민 님</div>
+              <div class="review-detail">소프트 코튼 와이드 팬츠 · 2026.02.22</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter-sec">
+    <div class="container">
+      <h3>Join the BLOOMÉ Family 💛</h3>
+      <p>뉴스레터를 구독하시면 신상품 소식과 특별 할인 혜택을 가장 먼저 받아보실 수 있어요</p>
+      <div class="nl-form">
+        <input type="email" placeholder="이메일 주소를 입력하세요">
+        <button>구독하기</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instagram -->
+  <section class="insta-sec">
+    <div class="container">
+      <h3>@BLOOME_OFFICIAL</h3>
+      <p>인스타그램에서 더 많은 스타일을 만나보세요</p>
+    </div>
+    <div class="insta-grid">
+      <div class="insta-item">
+        <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=400&q=80" alt="">
+        <div class="insta-ico"><i data-lucide="instagram"></i></div>
+      </div>
+      <div class="insta-item">
+        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&q=80" alt="">
+        <div class="insta-ico"><i data-lucide="instagram"></i></div>
+      </div>
+      <div class="insta-item">
+        <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=400&q=80" alt="">
+        <div class="insta-ico"><i data-lucide="instagram"></i></div>
+      </div>
+      <div class="insta-item">
+        <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=400&q=80" alt="">
+        <div class="insta-ico"><i data-lucide="instagram"></i></div>
+      </div>
+      <div class="insta-item">
+        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&q=80" alt="">
+        <div class="insta-ico"><i data-lucide="instagram"></i></div>
+      </div>
+      <div class="insta-item">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=400&q=80" alt="">
+        <div class="insta-ico"><i data-lucide="instagram"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="flogo">BLOOMÉ<sup>®</sup></div>
+          <p>당신의 일상에 피어나는 아름다움.<br>트렌디하면서도 편안한 데일리 패션,<br>블루메가 함께합니다.</p>
+          <div class="footer-social">
+            <a href="#"><i data-lucide="instagram"></i></a>
+            <a href="#"><i data-lucide="facebook"></i></a>
+            <a href="#"><i data-lucide="youtube"></i></a>
+          </div>
+        </div>
+        <div class="fcol">
+          <h5>SHOP</h5>
+          <a href="#">신상품</a><a href="#">베스트</a><a href="#">아우터</a><a href="#">원피스</a><a href="#">세트룩</a>
+        </div>
+        <div class="fcol">
+          <h5>HELP</h5>
+          <a href="#">고객센터</a><a href="#">배송 안내</a><a href="#">교환/반품</a><a href="#">사이즈 가이드</a><a href="#">FAQ</a>
+        </div>
+        <div class="fcol">
+          <h5>ABOUT</h5>
+          <a href="#">브랜드 스토리</a><a href="#">이용약관</a><a href="#">개인정보처리방침</a><a href="#">입점 문의</a>
+        </div>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <div class="fb-left">
+          <span class="fb-cs">고객센터</span>
+          <span class="fb-phone">1588-2026</span>
+          <span class="fb-time">평일 10:00 - 18:00 (점심 12:00 - 13:00 · 주말/공휴일 휴무)</span>
+        </div>
+        <span class="fb-copy">&copy; 2026 BLOOMÉ Inc. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <div class="scroll-top-btn" id="scrollTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <i data-lucide="chevron-up"></i>
+  </div>
+
+  <script>
+    lucide.createIcons();
+
+    // Hero Slider
+    let cur = 0;
+    const total = 3;
+    const sl = document.getElementById('heroSlider');
+    const dots = document.querySelectorAll('.hero-nav-dot');
+
+    function goSlide(n) {
+      cur = n;
+      sl.style.transform = `translateX(-${n * 100}%)`;
+      dots.forEach((d, i) => d.classList.toggle('active', i === n));
+    }
+    function nextSlide() { goSlide((cur + 1) % total); }
+    function prevSlide() { goSlide((cur - 1 + total) % total); }
+
+    let auto = setInterval(nextSlide, 4500);
+    document.querySelector('.hero').addEventListener('mouseenter', () => clearInterval(auto));
+    document.querySelector('.hero').addEventListener('mouseleave', () => { auto = setInterval(nextSlide, 4500); });
+
+    // Scroll Top
+    window.addEventListener('scroll', () => {
+      document.getElementById('scrollTopBtn').classList.toggle('show', window.scrollY > 300);
+    });
+  </script>
+</body>
+</html>

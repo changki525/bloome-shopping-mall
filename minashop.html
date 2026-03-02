@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MINASHOP - 여성 패션 쇼핑몰</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Outfit', sans-serif; background: #fdfaf8; color: #2e2826; }
+    a { text-decoration: none; color: inherit; cursor: pointer; }
+    a:hover { opacity: 0.7; }
+
+    /* Top Bar */
+    .top-bar {
+      display: flex; justify-content: flex-end; align-items: center;
+      gap: 16px; padding: 8px 120px;
+      background: #f7f2ef; font-size: 11px; font-weight: 500; color: #7d6b66;
+    }
+    .top-bar .divider { color: #ddd0cb; }
+
+    /* Main Header */
+    .main-header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 120px; background: #fff;
+    }
+    .logo { display: flex; align-items: center; gap: 8px; }
+    .logo svg { color: #bfa899; }
+    .logo span { font-size: 26px; font-weight: 700; letter-spacing: -0.5px; color: #2e2826; }
+    .search-bar {
+      display: flex; align-items: center; gap: 8px;
+      width: 400px; height: 40px; padding: 0 16px;
+      border-radius: 100px; background: #f7f2ef; border: 1px solid #ede4df;
+    }
+    .search-bar svg { color: #b5a8a3; width: 18px; height: 18px; }
+    .search-bar input {
+      border: none; background: transparent; font-family: 'Outfit'; font-size: 13px;
+      color: #2e2826; outline: none; width: 100%;
+    }
+    .search-bar input::placeholder { color: #b5a8a3; }
+    .utility-icons { display: flex; gap: 20px; align-items: center; }
+    .utility-icons svg { width: 22px; height: 22px; color: #2e2826; cursor: pointer; }
+    .utility-icons svg:hover { color: #bfa899; }
+
+    /* Navigation */
+    .nav-bar {
+      display: flex; justify-content: center; gap: 40px;
+      padding: 12px 120px; background: #fff;
+      border-bottom: 1px solid #ede4df;
+    }
+    .nav-bar a { font-size: 14px; font-weight: 500; color: #7d6b66; }
+    .nav-bar a:first-child { font-weight: 600; color: #2e2826; }
+    .nav-bar a.sale { font-weight: 600; color: #bfa899; }
+
+    /* Hero Banner */
+    .hero {
+      display: flex; padding: 0 120px; background: #f7f2ef; height: 520px;
+    }
+    .hero-text {
+      flex: 1; display: flex; flex-direction: column; justify-content: center;
+      gap: 24px; padding: 60px 0;
+    }
+    .hero-badge {
+      display: inline-flex; padding: 6px 16px; border-radius: 100px;
+      background: #bfa899; color: #fff; font-size: 11px;
+      font-weight: 600; letter-spacing: 1px; width: fit-content;
+    }
+    .hero-title {
+      font-size: 48px; font-weight: 700; line-height: 1.2;
+      letter-spacing: -1px; color: #2e2826; max-width: 500px;
+    }
+    .hero-sub {
+      font-size: 16px; color: #7d6b66; line-height: 1.6; max-width: 400px;
+    }
+    .hero-cta {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 14px 36px; border-radius: 100px;
+      background: #2e2826; color: #fff; font-size: 15px;
+      font-weight: 600; width: fit-content; cursor: pointer;
+      transition: background 0.2s;
+    }
+    .hero-cta:hover { background: #1a1918; }
+    .hero-cta svg { width: 18px; height: 18px; }
+    .hero-image {
+      width: 520px; height: 100%; border-radius: 16px;
+      object-fit: cover; flex-shrink: 0;
+    }
+
+    /* Promo Banner */
+    .promo-banner {
+      display: flex; justify-content: center; align-items: center;
+      gap: 12px; padding: 12px 120px;
+      background: #bfa899; color: #fff; font-size: 13px; font-weight: 500;
+      cursor: pointer;
+    }
+    .promo-banner svg { width: 16px; height: 16px; }
+    .promo-banner:hover { background: #b09888; }
+
+    /* Category Section */
+    .category-section {
+      display: flex; flex-direction: column; align-items: center;
+      gap: 32px; padding: 48px 120px;
+    }
+    .section-title {
+      font-size: 22px; font-weight: 700; letter-spacing: 2px; color: #2e2826;
+    }
+    .category-grid {
+      display: flex; justify-content: center; gap: 32px; width: 100%;
+    }
+    .category-item {
+      display: flex; flex-direction: column; align-items: center;
+      gap: 10px; cursor: pointer;
+    }
+    .category-item:hover .cat-circle { background: #ede4df; }
+    .cat-circle {
+      width: 72px; height: 72px; border-radius: 50%;
+      background: #f7f2ef; border: 1px solid #ede4df;
+      display: flex; justify-content: center; align-items: center;
+      transition: background 0.2s;
+    }
+    .cat-circle svg { width: 28px; height: 28px; color: #7d6b66; }
+    .cat-circle.accent { background: rgba(191,168,153,0.1); border-color: #bfa899; }
+    .cat-circle.accent svg { color: #bfa899; }
+    .cat-circle.hot svg { color: #bfa899; }
+    .category-item span { font-size: 12px; font-weight: 500; color: #2e2826; }
+    .category-item.sale-cat span { font-weight: 600; color: #bfa899; }
+
+    /* Product Section */
+    .product-section {
+      padding: 48px 120px; display: flex; flex-direction: column; gap: 32px;
+    }
+    .product-section.white-bg { background: #fff; }
+    .section-header {
+      display: flex; justify-content: space-between; align-items: center; width: 100%;
+    }
+    .section-header-left { display: flex; flex-direction: column; gap: 4px; }
+    .section-header-left h2 { font-size: 22px; font-weight: 700; letter-spacing: 1px; }
+    .section-header-left p { font-size: 14px; color: #b5a8a3; }
+    .more-btn {
+      display: flex; align-items: center; gap: 4px;
+      font-size: 13px; font-weight: 500; color: #7d6b66; cursor: pointer;
+    }
+    .more-btn svg { width: 16px; height: 16px; }
+    .more-btn:hover { color: #2e2826; }
+    .product-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
+    }
+    .product-card { cursor: pointer; }
+    .product-card:hover .product-img img { transform: scale(1.05); }
+    .product-img {
+      width: 100%; aspect-ratio: 280/360; border-radius: 12px;
+      overflow: hidden; background: #ede4df;
+    }
+    .product-img img {
+      width: 100%; height: 100%; object-fit: cover;
+      transition: transform 0.3s;
+    }
+    .product-info { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; }
+    .product-name { font-size: 14px; font-weight: 500; color: #2e2826; }
+    .price-row { display: flex; align-items: center; gap: 8px; }
+    .sale-price { font-size: 16px; font-weight: 700; color: #2e2826; }
+    .orig-price { font-size: 13px; color: #b5a8a3; text-decoration: line-through; }
+    .discount { font-size: 14px; font-weight: 700; color: #bfa899; }
+    .rating { display: flex; align-items: center; gap: 4px; font-size: 12px; color: #b5a8a3; }
+    .rating svg { width: 14px; height: 14px; color: #d4a64a; fill: #d4a64a; }
+
+    /* Best Banner */
+    .best-banner {
+      display: flex; justify-content: center; align-items: center;
+      height: 200px; background: #ded4cf; padding: 0 120px;
+    }
+    .best-banner-content {
+      display: flex; flex-direction: column; align-items: center; gap: 12px;
+    }
+    .hot-badge {
+      display: inline-flex; padding: 4px 12px; border-radius: 100px;
+      background: #bfa899; color: #fff; font-size: 11px;
+      font-weight: 700; letter-spacing: 1px;
+    }
+    .best-banner-content h2 {
+      font-size: 36px; font-weight: 700; letter-spacing: 2px; color: #2e2826;
+    }
+    .best-banner-content p { font-size: 15px; color: #7d6b66; }
+
+    /* Instagram Section */
+    .insta-section {
+      display: flex; flex-direction: column; align-items: center;
+      gap: 24px; padding: 48px 120px;
+    }
+    .insta-section h2 { font-size: 22px; font-weight: 700; letter-spacing: 1px; }
+    .insta-section p { font-size: 14px; color: #b5a8a3; }
+    .insta-grid {
+      display: flex; gap: 8px; width: 100%; height: 240px;
+    }
+    .insta-grid img {
+      flex: 1; height: 100%; object-fit: cover; border-radius: 8px;
+      cursor: pointer; transition: opacity 0.2s;
+    }
+    .insta-grid img:hover { opacity: 0.85; }
+
+    /* Footer */
+    .footer {
+      background: #3a302d; padding: 48px 120px; color: #fff;
+      display: flex; flex-direction: column; gap: 40px;
+    }
+    .footer-top { display: flex; justify-content: space-between; }
+    .footer-brand { width: 300px; display: flex; flex-direction: column; gap: 16px; }
+    .footer-logo { display: flex; align-items: center; gap: 8px; }
+    .footer-logo svg { color: #bfa899; }
+    .footer-logo span { font-size: 20px; font-weight: 700; }
+    .footer-brand p { font-size: 13px; color: #7d6b66; line-height: 1.6; }
+    .footer-social { display: flex; gap: 16px; }
+    .footer-social svg { width: 20px; height: 20px; color: #b5a8a3; cursor: pointer; }
+    .footer-social svg:hover { color: #fff; }
+    .footer-links { display: flex; gap: 64px; }
+    .footer-col { display: flex; flex-direction: column; gap: 12px; }
+    .footer-col h4 { font-size: 13px; font-weight: 600; letter-spacing: 1px; color: #fff; }
+    .footer-col a { font-size: 13px; color: #7d6b66; }
+    .footer-col a:hover { color: #b5a8a3; }
+    .footer-divider { width: 100%; height: 1px; background: #4a3e3b; }
+    .footer-bottom {
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .footer-cs { display: flex; align-items: center; gap: 24px; }
+    .footer-cs .cs-label { font-size: 13px; font-weight: 600; }
+    .footer-cs .cs-phone { font-size: 13px; font-weight: 500; color: #bfa899; }
+    .footer-cs .cs-hours { font-size: 12px; color: #7d6b66; }
+    .footer-copy { font-size: 12px; color: #7d6b66; }
+
+    /* Responsive */
+    @media (max-width: 1200px) {
+      .top-bar, .main-header, .nav-bar, .hero, .promo-banner,
+      .category-section, .product-section, .best-banner,
+      .insta-section, .footer { padding-left: 40px; padding-right: 40px; }
+      .product-grid { grid-template-columns: repeat(3, 1fr); }
+      .hero-image { width: 400px; }
+    }
+    @media (max-width: 768px) {
+      .top-bar, .main-header, .nav-bar, .hero, .promo-banner,
+      .category-section, .product-section, .best-banner,
+      .insta-section, .footer { padding-left: 20px; padding-right: 20px; }
+      .hero { flex-direction: column; height: auto; }
+      .hero-text { padding: 40px 0; }
+      .hero-image { width: 100%; height: 300px; }
+      .product-grid { grid-template-columns: repeat(2, 1fr); }
+      .nav-bar { gap: 20px; overflow-x: auto; justify-content: flex-start; }
+      .category-grid { overflow-x: auto; justify-content: flex-start; }
+      .search-bar { width: 200px; }
+      .insta-grid { height: 160px; }
+      .footer-top { flex-direction: column; gap: 32px; }
+      .footer-links { gap: 32px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <a>로그인</a><span class="divider">|</span>
+    <a>회원가입</a><span class="divider">|</span>
+    <a>주문조회</a><span class="divider">|</span>
+    <a>고객센터</a>
+  </div>
+
+  <!-- Main Header -->
+  <header class="main-header">
+    <div class="logo">
+      <i data-lucide="sparkles"></i>
+      <span>MINASHOP</span>
+    </div>
+    <div class="search-bar">
+      <i data-lucide="search"></i>
+      <input type="text" placeholder="검색어를 입력하세요">
+    </div>
+    <div class="utility-icons">
+      <i data-lucide="shopping-bag"></i>
+      <i data-lucide="heart"></i>
+      <i data-lucide="user"></i>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="nav-bar">
+    <a>신상품</a><a>BEST</a><a>아우터</a><a>상의</a><a>원피스</a>
+    <a>스커트</a><a>팬츠</a><a>홈웨어</a><a>세트룩</a><a>슈즈&백</a>
+    <a class="sale">SALE</a>
+  </nav>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <div class="hero-text">
+      <div class="hero-badge">SPRING COLLECTION 2026</div>
+      <h1 class="hero-title">설레는 봄맞이<br>새로운 시작</h1>
+      <p class="hero-sub">따뜻한 봄바람과 함께 찾아온 신상 컬렉션<br>지금 전 상품 10% 할인 중</p>
+      <a class="hero-cta">쇼핑하기 <i data-lucide="arrow-right"></i></a>
+    </div>
+    <img class="hero-image" src="https://images.unsplash.com/photo-1770294759101-fae1377d4d34?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080" alt="Spring Collection">
+  </section>
+
+  <!-- Promo Banner -->
+  <div class="promo-banner">
+    <i data-lucide="gift"></i>
+    <span>신규 회원가입 시 2,000원 할인쿠폰 + 무료배송 쿠폰 즉시 지급!</span>
+    <i data-lucide="chevron-right"></i>
+  </div>
+
+  <!-- Category Section -->
+  <section class="category-section">
+    <h2 class="section-title">CATEGORY</h2>
+    <div class="category-grid">
+      <div class="category-item"><div class="cat-circle hot"><i data-lucide="zap"></i></div><span>신상특가</span></div>
+      <div class="category-item"><div class="cat-circle hot"><i data-lucide="flame"></i></div><span>BEST</span></div>
+      <div class="category-item"><div class="cat-circle"><i data-lucide="cloud"></i></div><span>아우터</span></div>
+      <div class="category-item"><div class="cat-circle"><i data-lucide="flower-2"></i></div><span>원피스</span></div>
+      <div class="category-item"><div class="cat-circle"><i data-lucide="shirt"></i></div><span>상의</span></div>
+      <div class="category-item"><div class="cat-circle"><i data-lucide="scissors"></i></div><span>스커트</span></div>
+      <div class="category-item"><div class="cat-circle"><i data-lucide="maximize"></i></div><span>팬츠</span></div>
+      <div class="category-item"><div class="cat-circle"><i data-lucide="moon"></i></div><span>홈웨어</span></div>
+      <div class="category-item sale-cat"><div class="cat-circle accent"><i data-lucide="tag"></i></div><span>SALE</span></div>
+    </div>
+  </section>
+
+  <!-- New Arrivals -->
+  <section class="product-section">
+    <div class="section-header">
+      <div class="section-header-left">
+        <h2>NEW ARRIVALS</h2>
+        <p>이번 주 신상품을 만나보세요</p>
+      </div>
+      <a class="more-btn">더보기 <i data-lucide="chevron-right"></i></a>
+    </div>
+    <div class="product-grid">
+      <div class="product-card">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aebd?w=600&q=80" alt="플리츠 롱 스커트"></div>
+        <div class="product-info">
+          <div class="product-name">플리츠 롱 스커트</div>
+          <div class="price-row"><span class="sale-price">35,900원</span><span class="orig-price">49,900원</span><span class="discount">28%</span></div>
+          <div class="rating"><i data-lucide="star"></i> 4.9 (256)</div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80" alt="린넨 블렌드 자켓"></div>
+        <div class="product-info">
+          <div class="product-name">린넨 블렌드 자켓</div>
+          <div class="price-row"><span class="sale-price">59,900원</span><span class="orig-price">79,900원</span><span class="discount">25%</span></div>
+          <div class="rating"><i data-lucide="star"></i> 4.7 (89)</div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1434389677669-e08b4cda3a36?w=600&q=80" alt="소프트 니트 가디건"></div>
+        <div class="product-info">
+          <div class="product-name">소프트 니트 가디건</div>
+          <div class="price-row"><span class="sale-price">29,900원</span><span class="orig-price">39,900원</span><span class="discount">25%</span></div>
+          <div class="rating"><i data-lucide="star"></i> 4.8 (128)</div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=600&q=80" alt="플라워 원피스"></div>
+        <div class="product-info">
+          <div class="product-name">플라워 원피스</div>
+          <div class="price-row"><span class="sale-price">45,900원</span><span class="orig-price">59,900원</span><span class="discount">23%</span></div>
+          <div class="rating"><i data-lucide="star"></i> 4.6 (73)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Best Banner -->
+  <section class="best-banner">
+    <div class="best-banner-content">
+      <div class="hot-badge">HOT</div>
+      <h2>WEEKLY BEST</h2>
+      <p>이번 주 가장 사랑받은 아이템</p>
+    </div>
+  </section>
+
+  <!-- Best Items -->
+  <section class="product-section white-bg">
+    <div class="section-header">
+      <div class="section-header-left">
+        <h2>BEST ITEMS</h2>
+        <p>고객님들이 가장 많이 선택한 인기 상품</p>
+      </div>
+      <a class="more-btn">더보기 <i data-lucide="chevron-right"></i></a>
+    </div>
+    <div class="product-grid">
+      <div class="product-card">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=600&q=80" alt="코튼 와이드 팬츠"></div>
+        <div class="product-info">
+          <div class="product-name">코튼 와이드 팬츠</div>
+          <div class="price-row"><span class="sale-price">32,900원</span><span class="orig-price">45,000원</span><span class="discount">27%</span></div>
+          <div class="rating"><i data-lucide="star"></i> 4.9 (312)</div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1548624313-0396c75e4b1a?w=600&q=80" alt="크롭 트위드 자켓"></div>
+        <div class="product-info">
+          <div class="product-name">크롭 트위드 자켓</div>
+          <div class="price-row"><span class="sale-price">69,900원</span><span class="orig-price">89,900원</span><span class="discount">22%</span></div>
+          <div class="rating"><i data-lucide="star"></i> 4.8 (201)</div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1564257631407-4deb1f99d992?w=600&q=80" alt="실크 블라우스"></div>
+        <div class="product-info">
+          <div class="product-name">실크 블라우스</div>
+          <div class="price-row"><span class="sale-price">42,900원</span><span class="orig-price">55,000원</span><span class="discount">22%</span></div>
+          <div class="rating"><i data-lucide="star"></i> 4.7 (156)</div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img"><img src="https://images.unsplash.com/photo-1577900232427-18219b9166a0?w=600&q=80" alt="A라인 미디 스커트"></div>
+        <div class="product-info">
+          <div class="product-name">A라인 미디 스커트</div>
+          <div class="price-row"><span class="sale-price">27,900원</span><span class="orig-price">38,000원</span><span class="discount">27%</span></div>
+          <div class="rating"><i data-lucide="star"></i> 4.9 (189)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instagram Section -->
+  <section class="insta-section">
+    <h2>@MINASHOP</h2>
+    <p>인스타그램에서 더 많은 스타일을 만나보세요</p>
+    <div class="insta-grid">
+      <img src="https://images.unsplash.com/photo-1729808784479-7ec74dd35ba4?w=600&q=80" alt="Instagram 1">
+      <img src="https://images.unsplash.com/photo-1634758775044-6454600c88cd?w=600&q=80" alt="Instagram 2">
+      <img src="https://images.unsplash.com/photo-1658381466871-e4f24cbe75c8?w=600&q=80" alt="Instagram 3">
+      <img src="https://images.unsplash.com/photo-1612218934910-65d6b6fe36eb?w=600&q=80" alt="Instagram 4">
+      <img src="https://images.unsplash.com/photo-1681967115997-d281f7592b62?w=600&q=80" alt="Instagram 5">
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo"><i data-lucide="sparkles"></i><span>MINASHOP</span></div>
+        <p>당신의 일상에 특별한 스타일을 더합니다.<br>트렌디하면서도 편안한 데일리 패션.</p>
+        <div class="footer-social">
+          <i data-lucide="instagram"></i>
+          <i data-lucide="facebook"></i>
+          <i data-lucide="youtube"></i>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>SHOP</h4>
+          <a>신상품</a><a>베스트</a><a>아우터</a><a>원피스</a><a>세트룩</a>
+        </div>
+        <div class="footer-col">
+          <h4>HELP</h4>
+          <a>고객센터</a><a>배송안내</a><a>교환/반품</a><a>FAQ</a>
+        </div>
+        <div class="footer-col">
+          <h4>COMPANY</h4>
+          <a>회사소개</a><a>이용약관</a><a>개인정보처리방침</a><a>입점 문의</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-divider"></div>
+    <div class="footer-bottom">
+      <div class="footer-cs">
+        <span class="cs-label">고객센터</span>
+        <span class="cs-phone">1588-0000</span>
+        <span class="cs-hours">평일 10:00 - 17:00 (점심 12:00 - 13:00)</span>
+      </div>
+      <span class="footer-copy">&copy; 2026 MINASHOP. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script>lucide.createIcons();</script>
+</body>
+</html>
